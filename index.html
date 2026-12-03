@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src https://*.cloudfunctions.net https://*.run.app; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <script>if(location.protocol==="http:"&&location.hostname!=="localhost"){location.replace("https://"+location.host+location.pathname+location.search);}</script>
 <title>Woningen-tracker &middot; Surhuisterveen e.o.</title>
@@ -31,6 +31,9 @@
   header .eyebrow{color:#ffc9cd}
   header .updated{background:rgba(255,255,255,.12); border-color:rgba(255,255,255,.28); color:#fff}
   header .updated .lbl{color:rgba(255,255,255,.75)}
+  .ververs{display:inline-block; margin-top:8px; padding:6px 12px; border-radius:999px; background:#fff; color:var(--accent,#1f4fa3); font-size:.8rem; font-weight:700; border:0; cursor:pointer; font-family:inherit; white-space:nowrap}
+  .ververs:hover{opacity:.9} .ververs:disabled{opacity:.7; cursor:wait}
+  .ververs-status{font-size:.72rem; margin-top:6px; max-width:220px; color:rgba(255,255,255,.92)}
   .eyebrow{
     font-size:.72rem; letter-spacing:.09em; text-transform:uppercase;
     color:var(--accent); font-weight:600; margin-bottom:.5rem;
@@ -136,6 +139,8 @@
     <div class="updated">
       <div class="lbl">Laatst bijgewerkt</div>
       <div class="val">03-12-2026 11:10</div>
+      <button type="button" class="ververs" id="ververs">&#x21bb; Aanbod verversen</button>
+      <div class="ververs-status" id="scan-status" aria-live="polite"></div>
     </div>
   </header>
 
@@ -143,14 +148,13 @@
     <div class="tile"><b id="t-nk">12</b><span>koopwoningen actueel</span></div>
     <div class="tile"><b id="t-nh">0</b><span>huurwoningen actueel</span></div>
     <div class="tile"><b id="t-new">0</b><span>nieuw bij laatste scan</span></div>
-    <div class="tile"><b id="t-top">&ndash;</b><span>hoogste score</span></div>
-    <div class="tile"><b>&euro;&nbsp;386.500</b><span>mediane vraagprijs (koop)</span></div>
   </div>
 
   <div class="actions">
     <a class="btn btn-primary" href="https://www.funda.nl/zoeken/koop?selected_area=%5B%22surhuisterveen%22%2C%22opende%22%2C%22harkema%22%2C%22surhuizum%22%2C%22augustinusga%22%2C%22boelenslaan%22%2C%22drogeham%22%2C%22doezum%22%5D&price=%22280000-435000%22&object_type=%5B%22house%22%5D&sort=%22date_down%22" target="_blank" rel="noopener">Koop op Funda &rarr;</a>
     <a class="btn btn-primary" href="https://www.funda.nl/zoeken/huur?selected_area=%5B%22surhuisterveen%22%2C%22opende%22%2C%22harkema%22%2C%22surhuizum%22%2C%22augustinusga%22%2C%22boelenslaan%22%2C%22drogeham%22%2C%22doezum%22%5D&sort=%22date_down%22" target="_blank" rel="noopener">Huur op Funda &rarr;</a>
-    <a class="btn btn-ghost" href="https://www.pararius.nl/huurwoningen/surhuisterveen" target="_blank" rel="noopener">Pararius (huur)</a>
+    <a class="btn btn-ghost" href="https://www.pararius.nl/huurwoningen/surhuisterveen/straal-10/3-slaapkamers" target="_blank" rel="noopener">Pararius (huur)</a>
+    <a class="btn btn-ghost" href="https://www.huurwoningen.nl/in/surhuisterveen/?radius=10" target="_blank" rel="noopener">Huurwoningen.nl</a>
     <a class="btn btn-ghost" href="https://aanbod.vastgoednederland.nl/koopwoningen/surhuisterveen?q=Surhuisterveen&straal=5000&koopprijs_van=280000&koopprijs_tot=435000" target="_blank" rel="noopener">VBO-makelaars</a>
     <a class="btn btn-ghost" href="https://www.huislijn.nl/koopwoning/nederland/friesland/surhuisterveen" target="_blank" rel="noopener">Huislijn</a>
     <span class="hint">Deze tracker ververst elke ochtend automatisch; deze knoppen tonen het aanbod van dit moment.</span>
@@ -183,7 +187,7 @@
 
   <footer>
     <p>Scores (0&ndash;100) wegen tuingrootte, prijs, slaapkamers, woonoppervlak en energielabel; woningen in Surhuisterveen krijgen +10 en staan bovenaan. Grotere tuinen scoren hoger, maar niets onder de 80&nbsp;m&sup2; grens valt weg. &lsquo;Tuin&nbsp;&lt;&nbsp;80&nbsp;m&sup2;?&rsquo; betekent dat de gemeten achtertuin kleiner is &mdash; voor- en zijtuin tellen soms mee, dus check de listing.</p>
-    <p><strong>Bronnen die de scan doorzoekt:</strong> koop via Funda (NVM-makelaars), VBO-makelaars (via Vastgoed Nederland) en Huislijn; huur via Funda en Pararius; plus een brede webzoekopdracht als vangnet voor particulier aanbod. Foto&rsquo;s worden rechtstreeks bij de bron opgehaald. Dit overzicht wordt elke ochtend automatisch bijgewerkt.</p>
+    <p><strong>Bronnen die de scan doorzoekt:</strong> koop via Funda (NVM-makelaars), VBO-makelaars (via Vastgoed Nederland) en Huislijn; huur via Funda, Pararius en Huurwoningen.nl (10&nbsp;km rond Surhuisterveen); plus een brede webzoekopdracht als vangnet voor particulier aanbod. Foto&rsquo;s worden rechtstreeks bij de bron opgehaald. Dit overzicht wordt elke ochtend automatisch bijgewerkt.</p>
   </footer>
 </div>
 
@@ -194,7 +198,6 @@ const el = id => document.getElementById(id);
 const isNew = x => x.status === "nieuw";
 
 el("t-new").textContent = DATA.filter(isNew).length;
-el("t-top").textContent = DATA.length ? Math.max(...DATA.map(x=>x.score)) : "–";
 
 function labelBadge(l){
   if(!l || l==="–") return "";
@@ -256,6 +259,31 @@ function render(){
 }
 ["q","f-sort"].forEach(id => el(id).addEventListener("input", render));
 render();
+
+// Knop "Aanbod verversen": start de volledige scan via een kleine tussenserver (Firebase).
+// De sleutel van de scantaak staat daar als geheim, nooit in deze pagina.
+const SCAN_URL = "https://europe-west1-fereale-4e.cloudfunctions.net/frieslandscan";
+const hhmm = ms => new Intl.DateTimeFormat("nl-NL",{timeZone:"Europe/Amsterdam",hour:"2-digit",minute:"2-digit"}).format(new Date(ms));
+let herlaadGepland = false;
+function planHerladen(klaar){ if(herlaadGepland || !klaar) return; const ms = klaar - Date.now() + 60000;
+  if(ms > 0 && ms < 3600000){ herlaadGepland = true; setTimeout(()=>location.reload(), ms); } }
+function toonScan(s){ if(s && s.bezig){ el("scan-status").textContent = `Scan van alle sites bezig, klaar rond ${hhmm(s.klaarRond)}. De pagina ververst dan vanzelf.`; planHerladen(s.klaarRond); } }
+async function volledigeScan(){
+  const knop = el("ververs"), st = el("scan-status");
+  knop.disabled = true; st.textContent = "Scan wordt gestart…";
+  try{
+    const r = await fetch(SCAN_URL, {method:"POST"}); const d = await r.json();
+    if(d.ok){ st.textContent = `Scan van alle sites gestart, klaar rond ${hhmm(d.klaarRond)}. De pagina ververst dan vanzelf.`; planHerladen(d.klaarRond); }
+    else if(d.reden === "cooldown" || d.reden === "dagmax"){
+      st.textContent = d.bezig ? `Er loopt al een scan, klaar rond ${hhmm(d.klaarRond)}.`
+        : (d.reden === "dagmax" ? "Vandaag is er al vaak gescand; morgen kan het weer." : `Net gescand (${hhmm(d.last)}). Opnieuw kan vanaf ${hhmm(d.volgendeMogelijk)}.`);
+      if(d.bezig) planHerladen(d.klaarRond);
+    } else st.textContent = "De scan kon nu niet starten. Probeer het later opnieuw.";
+  }catch(e){ st.textContent = "De scan kon nu niet starten. Probeer het later opnieuw."; }
+  finally{ knop.disabled = false; }
+}
+fetch(SCAN_URL).then(r=>r.json()).then(toonScan).catch(()=>{});
+el("ververs").addEventListener("click", volledigeScan);
 </script>
 </body>
 </html>
