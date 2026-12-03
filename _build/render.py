@@ -39,6 +39,7 @@ listings = rd("listings.json", [])
 state = rd("state.json", {})   # { woning_id: {"firstSeen": "YYYY-MM-DD"} }
 streets = [s.lower() for s in rd("streets.json", [])]  # voorkeursstraten (optioneel)
 avoid = [s.lower() for s in rd("streets_avoid.json", [])]  # minder fijne straten (-10)
+fav = [s.lower() for s in rd("streets_favoriet.json", [])]  # favoriete straten: altijd favoriet (binnen criteria)
 
 def fid(url): return url.rstrip("/").split("/")[-1]
 
@@ -112,7 +113,7 @@ for w in listings:
         "prijs": w["prijs"], "woon": w["woon"], "perceel": w.get("perceel") or 0, "sk": w["sk"],
         "label": esc(w.get("label")) or "–", "url": esc(w["url"]),
         "score": max(0, min(100, base + (5 if voorkeur else 0))), "voorkeur": voorkeur, "minder": minder,
-        "hoofd": hoofd, "pin": bool(w.get("pin")),
+        "hoofd": hoofd, "pin": bool(w.get("pin")) or any(s in w["adres"].lower() for s in fav),
         "tuin": esc(w.get("tuin_note","")),
         "tuinTwijfel": False,
         "zolder": bool(w.get("zolder")), "voorbehoud": bool(w.get("voorbehoud")),
