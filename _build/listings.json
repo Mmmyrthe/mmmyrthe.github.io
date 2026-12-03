@@ -231,10 +231,10 @@
   "bouwjaar": "",
   "url": "https://www.funda.nl/detail/koop/surhuisterveen/huis-dubelspul-6/44693419/",
   "tuin_m2": null,
-  "tuin_note": "uit Funda-mail: 4 kamers (vermoedelijk 3 slaapkamers + woonkamer); tuin nog niet gecontroleerd",
-  "zolder": false,
+  "tuin_note": "uit Funda-mail: 4 kamers (3 slaapkamers + woonkamer) plus zolderkamer (volgens Myrthe, niet in de beschrijving); tuin nog niet gecontroleerd",
+  "zolder": true,
   "voorbehoud": false,
-  "foto": "",
+  "foto": "https://cloud.funda.nl/tiara-media/a6595242-eb8e-47f8-8c8f-2b99ccaa3b0d/05b5f760-e850-47ad-af0e-4406d843896a?options=width=1080,height=720",
   "bronnen": [
    "Funda (mail 02-12)"
   ],
