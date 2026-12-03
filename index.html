@@ -10,8 +10,8 @@
 <title>Woningen-tracker &middot; Surhuisterveen e.o.</title>
 <style>
   :root{
-    --bg:#f7f5f1; --card:#ffffff; --ink:#26221c; --muted:#7a7266; --line:#e8e3da;
-    --accent:#2f6b4f; --accent-soft:#e7f0ea; --gold:#b98a2e; --new:#b4552d;
+    --bg:#f2f5fa; --card:#ffffff; --ink:#14213d; --muted:#5d6a80; --line:#dce4f0;
+    --accent:#1c4fa0; --accent-soft:#e5edf9; --gold:#b98a2e; --new:#c8202f; --fries:#1c4fa0; --fries-dk:#11346e; --rood:#c8202f;
   }
   *{box-sizing:border-box; margin:0; padding:0}
   html{font-size:16px}
@@ -22,7 +22,15 @@
     font-feature-settings:"kern" 1,"liga" 1; text-rendering:optimizeLegibility;
   }
   .wrap{max-width:960px; margin:0 auto}
-  header{margin-bottom:1.75rem; display:flex; justify-content:space-between; align-items:flex-start; gap:1rem; flex-wrap:wrap}
+  header{margin-bottom:1.75rem; display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap;
+    background:linear-gradient(135deg,var(--fries),var(--fries-dk)); color:#fff; border-radius:16px;
+    padding:1.4rem 1.5rem; border-bottom:5px solid var(--rood); box-shadow:0 6px 18px rgba(17,52,110,.18)}
+  .kop{display:flex; gap:1.1rem; align-items:center}
+  .hart{width:68px; height:68px; flex-shrink:0; filter:drop-shadow(0 2px 3px rgba(0,0,0,.25))}
+  header .sub{color:rgba(255,255,255,.86)} header .sub strong{color:#fff}
+  header .eyebrow{color:#ffc9cd}
+  header .updated{background:rgba(255,255,255,.12); border-color:rgba(255,255,255,.28); color:#fff}
+  header .updated .lbl{color:rgba(255,255,255,.75)}
   .eyebrow{
     font-size:.72rem; letter-spacing:.09em; text-transform:uppercase;
     color:var(--accent); font-weight:600; margin-bottom:.5rem;
@@ -52,7 +60,7 @@
     padding:.55rem .95rem; border-radius:8px; text-decoration:none; cursor:pointer; border:1px solid transparent;
   }
   .btn-primary{background:var(--accent); color:#fff}
-  .btn-primary:hover{background:#255840}
+  .btn-primary:hover{background:var(--fries-dk)}
   .btn-ghost{background:var(--card); color:var(--ink); border-color:var(--line)}
   .btn-ghost:hover{border-color:var(--accent); color:var(--accent)}
   .actions .hint{font-size:.78rem; color:var(--muted)}
@@ -63,7 +71,7 @@
   .huis{
     background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden;
   }
-  .foto{display:block; width:100%; height:190px; object-fit:cover; background:#efece6}
+  .foto{display:block; width:100%; height:190px; object-fit:cover; background:#e6ecf5}
   .huis.nofoto .foto{display:none}
   .row{padding:1rem 1.15rem; display:grid; grid-template-columns:3.2rem 1fr auto; gap:1rem; align-items:center}
   .scorebox{
@@ -85,8 +93,8 @@
   .badges{display:flex; gap:.35rem; justify-content:flex-end; margin-top:.4rem; flex-wrap:wrap}
   .badge{font-size:.66rem; letter-spacing:.07em; text-transform:uppercase; font-weight:600;
     padding:.15rem .45rem; border-radius:99px}
-  .b-new{background:#f6e3d9; color:var(--new)}
-  .b-label{background:#eef2ee; color:#4c5a4c}
+  .b-new{background:#fbe2e4; color:var(--new)}
+  .b-label{background:#e8eef8; color:#34507a}
   .b-tuin{background:#fbf3e2; color:var(--gold)}
   .b-eA{background:#dff0e2; color:#1c6b3a}
   .b-eB{background:#e7f0d8; color:#4a7020}
@@ -95,7 +103,7 @@
   .b-eE{background:#fadfc9; color:#9c4a10}
   .b-eFG{background:#f8d9d2; color:#a03421}
   .badge[title]{cursor:help}
-  .bron{font-size:.72rem; color:#8a8f86; margin-top:.1rem}
+  .bron{font-size:.72rem; color:#7b879a; margin-top:.1rem}
   .uitleg{margin-top:1.5rem; background:var(--card); border:1px solid var(--line); border-radius:12px}
   .uitleg summary{padding:.85rem 1.15rem; cursor:pointer; font-weight:600; font-size:.9rem; list-style:none}
   .uitleg summary::before{content:"\2139\FE0E"; margin-right:.5rem; color:var(--accent)}
@@ -117,10 +125,13 @@
 <body>
 <div class="wrap">
   <header>
+    <div class="kop">
+    <svg class="hart" viewBox="0 0 283.5 283.5" aria-hidden="true"><path d="M98.7,54.5c-26.7,2.3-38.1,25.5-42.6,37.9-9.1,24.5-10.1,49.9-2.9,73.3,7,22.8,21.4,42.7,41.8,57.7,26.6,8.8,55.1,7.3,80.6-4.2,26-11.8,47.6-32.2,56.3-59.1,5.1-15.9,4.7-31.2-4.1-42.3-10.8-13.5-25.5-18-40.9-10.1h0c-6.5,3.3-11.1,8.7-16.4,14.9-3.1,3.6-6.3,7.4-10.2,11-4.1,3.8-9.1,5.6-14.3,5.1-5.3-.5-10.4-3.5-13.6-8.1-5.9-8.2-3-17.2-.8-24.5,2.7-8.5,5.7-18.1.6-32.2-2.5-7-14.2-21.1-33.4-19.4Z" fill="#fff"/><path d="M101.8,54.4c17.3,0,27.9,12.9,30.3,19.6,5.1,14.1,2.1,23.7-.6,32.2-2.3,7.2-5.1,16.2.8,24.5,3.2,4.5,8.3,7.5,13.6,8.1.6,0,1.1,0,1.7,0,4.6,0,9-1.8,12.6-5.2,3.8-3.6,7.1-7.4,10.2-11,5.3-6.2,9.9-11.6,16.4-14.9,5.1-2.6,10.2-3.9,15-3.9,9.7,0,18.7,5,25.9,14,8.9,11.1,9.3,26.4,4.1,42.3-8.7,26.9-30.3,47.4-56.3,59.1-14.5,6.6-30,9.9-45.6,9.9s-23.5-1.9-34.9-5.6c-20.4-15-34.8-34.9-41.8-57.7-7.2-23.4-6.2-48.8,2.9-73.3,4.6-12.3,16-35.6,42.6-37.9,1.1,0,2.1-.1,3.1-.1M101.8,40.2c-1.4,0-2.9,0-4.3.2-24.8,2.1-44.2,18.9-54.7,47.1-10.2,27.5-11.3,56-3.2,82.4,7.9,25.7,24.1,48.2,46.9,65l1.8,1.3,2.1.7c12.8,4.2,26,6.4,39.4,6.4s35.1-3.7,51.5-11.1c15-6.8,28.1-15.8,39-26.9,11.7-12,20.1-25.7,25-40.8,7-21.7,4.7-41.4-6.5-55.5-9.9-12.5-23.1-19.3-36.9-19.3-7.2,0-14.4,1.8-21.5,5.4-9,4.6-15,11.6-20.7,18.3-3,3.5-5.8,6.8-9.1,9.9-.7.6-1.7,1.4-2.9,1.4s-.2,0-.3,0c-1.2-.1-2.7-1-3.5-2.2-1.5-2.1-.9-5.3,1.2-12,3-9.5,7.1-22.6.4-41.2-4-11.2-19.4-29-43.6-29h0Z" fill="#fff"/></svg>
     <div>
       <div class="eyebrow">Househunting &middot; scan 2&times; per dag</div>
       <h1>Woningen-tracker &mdash; Surhuisterveen e.o.</h1>
       <p class="sub"><strong>Gebied:</strong> Surhuisterveen + 5&nbsp;km (o.a. Opende, Harkema, Surhuizum, Augustinusga, Boelenslaan, Drogeham, Doezum). <strong>Koop:</strong> &euro;&nbsp;280.000&ndash;435.000, minimaal 3&nbsp;slaapkamers, met tuin (grotere tuin scoort hoger). <strong>Huur:</strong> geen prijsgrens, minimaal 3&nbsp;slaapkamers, met tuin (geen minimumgrootte).</p>
+    </div>
     </div>
     <div class="updated">
       <div class="lbl">Laatst bijgewerkt</div>
