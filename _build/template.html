@@ -120,7 +120,7 @@
     <div>
       <div class="eyebrow">Househunting &middot; scan 2&times; per dag</div>
       <h1>Woningen-tracker &mdash; Surhuisterveen e.o.</h1>
-      <p class="sub"><strong>Gebied:</strong> Surhuisterveen + 5&nbsp;km (o.a. Opende, Harkema, Surhuizum, Augustinusga, Boelenslaan, Drogeham, Doezum). <strong>Koop:</strong> &euro;&nbsp;280.000&ndash;435.000, minimaal 3&nbsp;slaapkamers, met tuin (grotere tuin scoort hoger). <strong>Huur:</strong> geen prijsgrens, minimaal 3&nbsp;slaapkamers, met tuin (geen minimumgrootte). Pluspunt: slaapkamer op zolder.</p>
+      <p class="sub"><strong>Gebied:</strong> Surhuisterveen + 5&nbsp;km (o.a. Opende, Harkema, Surhuizum, Augustinusga, Boelenslaan, Drogeham, Doezum). <strong>Koop:</strong> &euro;&nbsp;280.000&ndash;435.000, minimaal 3&nbsp;slaapkamers, met tuin (grotere tuin scoort hoger). <strong>Huur:</strong> geen prijsgrens, minimaal 3&nbsp;slaapkamers, met tuin (geen minimumgrootte).</p>
     </div>
     <div class="updated">
       <div class="lbl">Laatst bijgewerkt</div>
@@ -166,7 +166,7 @@
     <div class="body">
       <p><strong>Score (0&ndash;100):</strong> hoe goed de woning bij jullie wensen past. Telt mee: tuingrootte, prijs (goedkoper is beter binnen het budget), aantal slaapkamers, woonoppervlak, energielabel, een slaapkamer op zolder (+10) en een voorkeursstraat (+5). Boven de 75 is een sterke match; onder de 60 voldoet de woning w&eacute;l aan de eisen maar zonder extra&rsquo;s.</p>
       <p><strong>Energielabel</strong> (schaal A&ndash;G): hoe zuinig de woning is &mdash; <span class="badge b-eA">A = zeer zuinig</span> <span class="badge b-eC">C&ndash;D = gemiddeld</span> <span class="badge b-eFG">F&ndash;G = onzuinig</span>. Een slechter label betekent hogere energiekosten en vaak nog isolatiewerk.</p>
-      <p><span class="badge b-new">Nieuw</span> vandaag voor het eerst gevonden &middot; <span class="badge b-new">Onder voorbehoud</span> er is al een koper, verkoop bijna rond &middot; <span class="badge b-label">Zolderkamer</span> slaapkamer op zolder aanwezig (jullie wens) &middot; <span class="badge b-label">Voorkeursstraat</span> straat van jullie voorkeurslijst.</p>
+      <p><span class="badge b-new">Nieuw</span> vandaag voor het eerst gevonden &middot; <span class="badge b-new">Onder voorbehoud</span> er is al een koper, verkoop bijna rond &middot; <span class="badge b-label">Zolderkamer</span> slaapkamer op zolder aanwezig (ter info) &middot; <span class="badge b-label">Voorkeursstraat</span> straat van jullie voorkeurslijst.</p>
     </div>
   </details>
 
@@ -216,7 +216,7 @@ function card(x){
           ${x.pin ? '<span class="badge b-new" title="Door Myrthe bovenaan gezet">Favoriet</span>' : ""}
           ${x.voorkeur ? '<span class="badge b-label" title="Deze straat staat op jullie voorkeurslijst (+5 score)">Voorkeursstraat</span>' : ""}
           ${x.voorbehoud ? '<span class="badge b-new" title="Er is al een koper; de verkoop is bijna rond">Onder voorbehoud</span>' : ""}
-          ${x.zolder ? '<span class="badge b-label" title="Slaapkamer op zolder aanwezig (+10 score)">Zolderkamer</span>' : ""}
+          ${x.zolder ? '<span class="badge b-label" title="Slaapkamer op zolder aanwezig (ter info, telt niet mee in de score)">Zolderkamer</span>' : ""}
           ${labelBadge(x.label)}
           ${x.tuinTwijfel ? '<span class="badge b-tuin" title="De gemeten achtertuin is kleiner dan 80 m² — voor- en zijtuin tellen soms mee, check de listing">Tuin &lt; 80 m&sup2;?</span>' : ""}
         </div>

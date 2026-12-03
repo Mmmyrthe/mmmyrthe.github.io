@@ -61,7 +61,6 @@ def score_koop(w):
     sk = w["sk"]; s += 0 if sk<=3 else 5 if sk==4 else 8
     woon = w["woon"]; s += 10 if woon>=140 else 8 if woon>=120 else 4 if woon>=100 else 2
     s += label_pts(w.get("label"))
-    s += 10 if w.get("zolder") else 0
     return min(100, s)
 
 def score_huur(w):
@@ -73,7 +72,6 @@ def score_huur(w):
     sk = w["sk"]; s += 0 if sk<=3 else 5 if sk==4 else 8
     woon = w["woon"]; s += 10 if woon>=140 else 8 if woon>=120 else 4 if woon>=100 else 2
     s += label_pts(w.get("label"))
-    s += 10 if w.get("zolder") else 0
     return min(100, s)
 
 REQ_KOOP = ("url", "adres", "prijs", "woon", "sk")
