@@ -14,7 +14,10 @@
   "tuin_note": "achtertuin 105 m² (oost, achterom) + tuin rondom, overkapping",
   "zolder": true,
   "voorbehoud": false,
-  "foto": "https://cloud.funda.nl/valentina_media/228/721/581.jpg?options=width=1080"
+  "foto": "https://cloud.funda.nl/valentina_media/228/721/581.jpg?options=width=1080",
+  "bronnen": [
+   "Funda"
+  ]
  },
  {
   "type": "koop",
@@ -31,7 +34,10 @@
   "tuin_note": "achter- en voortuin (onderhoudsarm, overkapping), houten garage",
   "zolder": true,
   "voorbehoud": false,
-  "foto": "https://cloud.funda.nl/valentina_media/233/534/445.jpg?options=width=1080"
+  "foto": "https://cloud.funda.nl/valentina_media/233/534/445.jpg?options=width=1080",
+  "bronnen": [
+   "Funda"
+  ]
  },
  {
   "type": "koop",
@@ -48,7 +54,10 @@
   "tuin_note": "achtertuin 102 m² (zuid, achterom) + voor-/zijtuin, overkapping 18 m²",
   "zolder": true,
   "voorbehoud": false,
-  "foto": "https://cloud.funda.nl/valentina_media/237/344/767.jpg?options=width=1080"
+  "foto": "https://cloud.funda.nl/valentina_media/237/344/767.jpg?options=width=1080",
+  "bronnen": [
+   "Funda"
+  ]
  },
  {
   "type": "koop",
@@ -65,7 +74,10 @@
   "tuin_note": "achtertuin 75 m² (noordoost) + voortuin en zonneterras",
   "zolder": true,
   "voorbehoud": true,
-  "foto": "https://cloud.funda.nl/valentina_media/235/467/495.jpg?options=width=1080"
+  "foto": "https://cloud.funda.nl/valentina_media/235/467/495.jpg?options=width=1080",
+  "bronnen": [
+   "Funda"
+  ]
  },
  {
   "type": "koop",
@@ -82,7 +94,10 @@
   "tuin_note": "achtertuin 110 m² (zuidoost) + voortuin, tuinkamer",
   "zolder": false,
   "voorbehoud": true,
-  "foto": "https://cloud.funda.nl/valentina_media/237/042/355.jpg?options=width=1080"
+  "foto": "https://cloud.funda.nl/valentina_media/237/042/355.jpg?options=width=1080",
+  "bronnen": [
+   "Funda"
+  ]
  },
  {
   "type": "koop",
@@ -99,7 +114,10 @@
   "tuin_note": "achtertuin 120 m² (west) met tuinschuur + voor- en zijtuin",
   "zolder": false,
   "voorbehoud": false,
-  "foto": "https://cloud.funda.nl/valentina_media/226/499/265.jpg?options=width=1080"
+  "foto": "https://cloud.funda.nl/valentina_media/226/499/265.jpg?options=width=1080",
+  "bronnen": [
+   "Funda"
+  ]
  },
  {
   "type": "koop",
@@ -116,7 +134,10 @@
   "tuin_note": "achtertuin 125 m² (zuidwest) + voortuin en zonneterras",
   "zolder": false,
   "voorbehoud": true,
-  "foto": ""
+  "foto": "",
+  "bronnen": [
+   "Funda"
+  ]
  },
  {
   "type": "koop",
@@ -133,7 +154,10 @@
   "tuin_note": "achtertuin 125 m² (zuidwest) + voortuin en zonneterras",
   "zolder": false,
   "voorbehoud": false,
-  "foto": ""
+  "foto": "",
+  "bronnen": [
+   "Funda"
+  ]
  },
  {
   "type": "koop",
@@ -150,6 +174,69 @@
   "tuin_note": "achtertuin 125 m² (zuidoost, achterom) + voortuin, garage",
   "zolder": false,
   "voorbehoud": false,
-  "foto": "https://cloud.funda.nl/valentina_media/237/002/256.jpg?options=width=1080"
+  "foto": "https://cloud.funda.nl/valentina_media/237/002/256.jpg?options=width=1080",
+  "bronnen": [
+   "Funda"
+  ]
+ },
+ {
+  "type": "koop",
+  "plaats": "Surhuisterveen",
+  "adres": "Vierhuisterweg 26-K",
+  "prijs": 435000,
+  "woon": 124,
+  "perceel": 397,
+  "sk": 4,
+  "label": "A",
+  "bouwjaar": 2012,
+  "url": "https://www.funda.nl/detail/koop/surhuisterveen/huis-vierhuisterweg-26-k/44668554/",
+  "tuin_m2": 125,
+  "tuin_note": "achtertuin 125 m² (oost, achterom) + voor-/zijtuin, schuur",
+  "zolder": true,
+  "voorbehoud": false,
+  "foto": "https://cloud.funda.nl/valentina_media/237/356/770.jpg?options=width=1080",
+  "bronnen": [
+   "Funda"
+  ]
+ },
+ {
+  "type": "koop",
+  "plaats": "Harkema",
+  "adres": "Ringwyk 18",
+  "prijs": 435000,
+  "woon": 113,
+  "perceel": 440,
+  "sk": 3,
+  "label": "A",
+  "bouwjaar": 1995,
+  "url": "https://www.funda.nl/detail/koop/harkema/huis-ringwyk-18/44685983/",
+  "tuin_m2": 195,
+  "tuin_note": "achtertuin 195 m² (noordoost, achterom) + voor-/zijtuin, tuinhuis",
+  "zolder": false,
+  "voorbehoud": false,
+  "foto": "https://cloud.funda.nl/valentina_media/237/923/434.jpg?options=width=1080",
+  "bronnen": [
+   "Funda"
+  ]
+ },
+ {
+  "type": "koop",
+  "plaats": "Surhuisterveen",
+  "adres": "Dûbelspul 6",
+  "prijs": 337500,
+  "woon": 101,
+  "perceel": null,
+  "sk": 3,
+  "label": "",
+  "bouwjaar": "",
+  "url": "https://www.funda.nl/detail/koop/surhuisterveen/huis-dubelspul-6/44693419/",
+  "tuin_m2": null,
+  "tuin_note": "uit Funda-mail: 4 kamers (vermoedelijk 3 slaapkamers + woonkamer); tuin nog niet gecontroleerd",
+  "zolder": false,
+  "voorbehoud": false,
+  "foto": "",
+  "bronnen": [
+   "Funda (mail 02-12)"
+  ]
  }
 ]

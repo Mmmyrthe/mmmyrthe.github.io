@@ -95,6 +95,7 @@
   .b-eE{background:#fadfc9; color:#9c4a10}
   .b-eFG{background:#f8d9d2; color:#a03421}
   .badge[title]{cursor:help}
+  .bron{font-size:.72rem; color:#8a8f86; margin-top:.1rem}
   .uitleg{margin-top:1.5rem; background:var(--card); border:1px solid var(--line); border-radius:12px}
   .uitleg summary{padding:.85rem 1.15rem; cursor:pointer; font-weight:600; font-size:.9rem; list-style:none}
   .uitleg summary::before{content:"\2139\FE0E"; margin-right:.5rem; color:var(--accent)}
@@ -119,7 +120,7 @@
     <div>
       <div class="eyebrow">Househunting &middot; scan 2&times; per dag</div>
       <h1>Woningen-tracker &mdash; Surhuisterveen, Opende &amp; Harkema</h1>
-      <p class="sub"><strong>Koop:</strong> &euro;&nbsp;280.000&ndash;430.000, minimaal 3&nbsp;slaapkamers, met tuin (grotere tuin scoort hoger). <strong>Huur:</strong> tot &euro;&nbsp;1.500 p/mnd, minimaal 3&nbsp;slaapkamers, met tuin (geen minimumgrootte). Pluspunt: slaapkamer op zolder.</p>
+      <p class="sub"><strong>Koop:</strong> &euro;&nbsp;280.000&ndash;435.000, minimaal 3&nbsp;slaapkamers, met tuin (grotere tuin scoort hoger). <strong>Huur:</strong> geen prijsgrens, minimaal 3&nbsp;slaapkamers, met tuin (geen minimumgrootte). Pluspunt: slaapkamer op zolder.</p>
     </div>
     <div class="updated">
       <div class="lbl">Laatst bijgewerkt</div>
@@ -136,10 +137,10 @@
   </div>
 
   <div class="actions">
-    <a class="btn btn-primary" href="https://www.funda.nl/zoeken/koop?selected_area=%5B%22surhuisterveen%22%2C%22opende%22%2C%22harkema%22%5D&price=%22280000-430000%22&object_type=%5B%22house%22%5D&sort=%22date_down%22" target="_blank" rel="noopener">Koop op Funda &rarr;</a>
+    <a class="btn btn-primary" href="https://www.funda.nl/zoeken/koop?selected_area=%5B%22surhuisterveen%22%2C%22opende%22%2C%22harkema%22%5D&price=%22280000-435000%22&object_type=%5B%22house%22%5D&sort=%22date_down%22" target="_blank" rel="noopener">Koop op Funda &rarr;</a>
     <a class="btn btn-primary" href="https://www.funda.nl/zoeken/huur?selected_area=%5B%22surhuisterveen%22%5D&price=%22-1500%22&sort=%22date_down%22" target="_blank" rel="noopener">Huur op Funda &rarr;</a>
     <a class="btn btn-ghost" href="https://www.pararius.nl/huurwoningen/surhuisterveen" target="_blank" rel="noopener">Pararius (huur)</a>
-    <a class="btn btn-ghost" href="https://aanbod.vastgoednederland.nl/koopwoningen/surhuisterveen?q=Surhuisterveen&straal=1000&koopprijs_van=&koopprijs_tot=430000" target="_blank" rel="noopener">VBO-makelaars</a>
+    <a class="btn btn-ghost" href="https://aanbod.vastgoednederland.nl/koopwoningen/surhuisterveen?q=Surhuisterveen&straal=1000&koopprijs_van=&koopprijs_tot=435000" target="_blank" rel="noopener">VBO-makelaars</a>
     <a class="btn btn-ghost" href="https://www.huislijn.nl/koopwoning/nederland/friesland/surhuisterveen" target="_blank" rel="noopener">Huislijn</a>
     <span class="hint">Deze tracker ververst automatisch twee keer per dag; deze knoppen tonen het aanbod van dit moment.</span>
   </div>
@@ -200,6 +201,7 @@ function card(x){
       <div>
         <h2><a href="${x.url}" target="_blank" rel="noopener">${x.adres}</a></h2>
         <div class="plaats">${x.plaats}${x.bouwjaar ? " &middot; bouwjaar " + x.bouwjaar : ""}</div>
+        ${x.bronnen && x.bronnen.length ? `<div class="bron">Bron: ${x.bronnen.join(" &middot; ")}</div>` : ""}
         <div class="specs">
           <span>${x.woon}&nbsp;m&sup2; wonen</span>
           ${x.perceel ? `<span>${nf.format(x.perceel)}&nbsp;m&sup2; perceel</span>` : ""}

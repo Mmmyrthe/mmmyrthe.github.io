@@ -12,10 +12,9 @@ minimumgrootte.
 """
 import json, statistics, sys, os, html
 
-# Criteria (per 03-12-2026)
+# Criteria (per 03-12-2026): koop 280k-435k, huur zonder prijsgrens, min. 3 slaapkamers
 MIN_KOOP = 280000
-MAX_KOOP = 430000
-MAX_HUUR = 1500
+MAX_KOOP = 435000
 MIN_SK = 3
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -67,14 +66,14 @@ def score_huur(w):
     tuin = w.get("tuin_m2")
     t = tuin if tuin is not None else 50   # tuin aanwezig (eis) maar niet gemeten
     s += 16 if t>=200 else 12 if t>=100 else 8 if t>=50 else 4
-    s += max(0, round((1500 - w["prijs"]) / 1500 * 12))   # goedkoper = beter binnen budget
+    s += max(0, round((1500 - w["prijs"]) / 1500 * 12))   # alleen score, geen eis   # goedkoper = beter binnen budget
     sk = w["sk"]; s += 0 if sk<=3 else 5 if sk==4 else 8
     woon = w["woon"]; s += 10 if woon>=140 else 8 if woon>=120 else 4 if woon>=100 else 2
     s += label_pts(w.get("label"))
     s += 10 if w.get("zolder") else 0
     return min(100, s)
 
-REQ_KOOP = ("url", "adres", "prijs", "woon", "perceel", "sk")
+REQ_KOOP = ("url", "adres", "prijs", "woon", "sk")
 REQ_HUUR = ("url", "adres", "prijs", "woon", "sk")
 items = []
 seen_ids = set()
@@ -88,8 +87,7 @@ for w in listings:
         skipped.append((w.get("adres") or w.get("url") or "?", missing))
         continue
     buiten = (w["sk"] < MIN_SK or
-              (typ == "koop" and not (MIN_KOOP <= w["prijs"] <= MAX_KOOP)) or
-              (typ == "huur" and w["prijs"] > MAX_HUUR))
+              (typ == "koop" and not (MIN_KOOP <= w["prijs"] <= MAX_KOOP)))
     if buiten:
         skipped.append((w.get("adres") or "?", ["buiten criteria"]))
         continue
@@ -115,6 +113,7 @@ for w in listings:
         "zolder": bool(w.get("zolder")), "voorbehoud": bool(w.get("voorbehoud")),
         "bouwjaar": esc(w.get("bouwjaar","")), "foto": esc(w.get("foto","")),
         "dist": 0, "rand": False,
+        "bronnen": [esc(b) for b in (w.get("bronnen") or [])],
         "firstSeen": first, "status": "nieuw" if is_new else "actueel",
     })
 
