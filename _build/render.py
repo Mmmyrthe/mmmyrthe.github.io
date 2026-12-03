@@ -16,6 +16,7 @@ import json, statistics, sys, os, html
 MIN_KOOP = 280000
 MAX_KOOP = 435000
 MIN_SK = 3
+HOOFDDORP = "surhuisterveen"   # woningen hier: +10 score en altijd bovenaan
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -37,6 +38,7 @@ def rd(p, default):
 listings = rd("listings.json", [])
 state = rd("state.json", {})   # { woning_id: {"firstSeen": "YYYY-MM-DD"} }
 streets = [s.lower() for s in rd("streets.json", [])]  # voorkeursstraten (optioneel)
+avoid = [s.lower() for s in rd("streets_avoid.json", [])]  # minder fijne straten (-10)
 
 def fid(url): return url.rstrip("/").split("/")[-1]
 
@@ -46,13 +48,14 @@ def esc(v):
     return html.escape(str(v), quote=True) if v is not None else v
 
 def label_pts(l):
-    if l and l.startswith("A"): return 8
+    if not l: return 4   # onbekend = neutraal
+    if l.startswith("A"): return 8
     return {"B":6,"C":4,"D":2,"E":1}.get(l, 0)
 
 def score_koop(w):
     s = 40
     tuin = w.get("tuin_m2")
-    t = tuin if tuin is not None else max(0, (w.get("perceel") or 0) - 130)
+    t = tuin if tuin is not None else (max(0, w["perceel"] - 130) if w.get("perceel") else 100)  # onbekend = neutraal
     s += 20 if t>=300 else 16 if t>=200 else 12 if t>=150 else 8 if t>=100 else 4
     s += round((MAX_KOOP - w["prijs"]) / 100000 * 12)
     sk = w["sk"]; s += 0 if sk<=3 else 5 if sk==4 else 8
@@ -102,12 +105,16 @@ for w in listings:
         new_ids.append(i)
     tuin = w.get("tuin_m2")
     voorkeur = any(s in w["adres"].lower() for s in streets)
+    minder = any(s in w["adres"].lower() for s in avoid)
+    hoofd = (w.get("plaats") or "").lower() == HOOFDDORP
     base = score_huur(w) if typ == "huur" else score_koop(w)
+    base += (10 if hoofd else 0) - (10 if minder else 0)
     items.append({
         "id": i, "type": typ, "adres": esc(w["adres"]), "plaats": esc(w.get("plaats") or "Surhuisterveen"),
         "prijs": w["prijs"], "woon": w["woon"], "perceel": w.get("perceel") or 0, "sk": w["sk"],
         "label": esc(w.get("label")) or "–", "url": esc(w["url"]),
-        "score": min(100, base + (5 if voorkeur else 0)), "voorkeur": voorkeur,
+        "score": max(0, min(100, base + (5 if voorkeur else 0))), "voorkeur": voorkeur, "minder": minder,
+        "hoofd": hoofd, "pin": bool(w.get("pin")),
         "tuin": esc(w.get("tuin_note","")),
         "tuinTwijfel": False,
         "zolder": bool(w.get("zolder")), "voorbehoud": bool(w.get("voorbehoud")),
@@ -117,7 +124,7 @@ for w in listings:
         "firstSeen": first, "status": "nieuw" if is_new else "actueel",
     })
 
-items.sort(key=lambda x: -x["score"])
+items.sort(key=lambda x: (not x["pin"], not x["hoofd"], -x["score"]))
 
 # state bijwerken — bewaar ook ids die niet (meer) in listings staan maar wel
 # een 'rejected'-notitie hebben, zodat afgewezen woningen niet opnieuw

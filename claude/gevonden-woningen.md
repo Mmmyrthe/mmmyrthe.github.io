@@ -1,5 +1,7 @@
 # Gevonden woningen — Househunting-agent
 
+**Update 03-12-2026 (rangorde):** woningen in Surhuisterveen +10 score en altijd bovenaan; Taeke Schuilengalaan −10 (_build/streets_avoid.json, op verzoek Myrthe: minder fijne straat). Dûbelspul 6 door Myrthe als favoriet bovenaan gezet (veld "pin": true in listings.json — behouden). Onbekende tuin/label tellen neutraal in de score.
+
 **Update 03-12-2026 10:35:** criteria aangepast: koop € 280.000–435.000, huur zonder prijsgrens, ≥3 slaapkamers, tuin verplicht. Vierhuisterweg 26-K en Ringwyk 18 weer op de site. Dûbelspul 6 (44693419) op de site geplaatst op basis van de Funda-mail (4 kamers, ±3 slaapkamers; tuin nog niet gecontroleerd). Elke woning heeft nu een veld "bronnen" (getoond op de site). Site: 12 koop, 0 huur.
 
 **Update 03-12-2026 (handmatig):** logboek verhuisd naar de repo (claude/gevonden-woningen.md); de geplande taak leest en schrijft het hier. Criteria per 03-12: koop **€ 280.000–430.000**, huur max € 1.500/mnd, beide **≥3 slaapkamers** en tuin verplicht (geen minimum). Hierdoor vallen af: Vierhuisterweg 26-K en Ringwyk 18 (€ 435k), Langelaan 45 (€ 250k). Site bijgewerkt naar 9 koopwoningen. Nieuw uit Funda-mail 02-12: **Dûbelspul 6, Surhuisterveen** (44693419), € 337.500, 101 m², 4 kamers — slaapkamers/tuin nog niet gecontroleerd (detailpagina geblokkeerd).

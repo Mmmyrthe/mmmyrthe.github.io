@@ -213,6 +213,7 @@ function card(x){
         <b>&euro;&nbsp;${nf.format(x.prijs)}</b><span class="kk">${x.type === "huur" ? "per maand" : "kosten koper"}</span>
         <div class="badges">
           ${isNew(x) ? '<span class="badge b-new" title="Bij de laatste scan voor het eerst gevonden">Nieuw</span>' : ""}
+          ${x.pin ? '<span class="badge b-new" title="Door Myrthe bovenaan gezet">Favoriet</span>' : ""}
           ${x.voorkeur ? '<span class="badge b-label" title="Deze straat staat op jullie voorkeurslijst (+5 score)">Voorkeursstraat</span>' : ""}
           ${x.voorbehoud ? '<span class="badge b-new" title="Er is al een koper; de verkoop is bijna rond">Onder voorbehoud</span>' : ""}
           ${x.zolder ? '<span class="badge b-label" title="Slaapkamer op zolder aanwezig (+10 score)">Zolderkamer</span>' : ""}
@@ -229,10 +230,11 @@ function render(){
   const sort = el("f-sort").value;
   let rows = DATA.filter(x => !q || (x.adres+" "+x.plaats).toLowerCase().includes(q));
   rows.sort((a,b)=>
-    sort==="prijs" ? a.prijs-b.prijs :
+    (b.pin?1:0)-(a.pin?1:0) || (b.hoofd?1:0)-(a.hoofd?1:0) ||
+    (sort==="prijs" ? a.prijs-b.prijs :
     sort==="perceel" ? b.perceel-a.perceel :
     sort==="nieuw" ? (b.firstSeen.localeCompare(a.firstSeen) || b.score-a.score) :
-    b.score-a.score);
+    b.score-a.score));
   el("count").textContent = rows.length + " van " + DATA.length;
   const koop = rows.filter(x => x.type !== "huur");
   const huur = rows.filter(x => x.type === "huur");
