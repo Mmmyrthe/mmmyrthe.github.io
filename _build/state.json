@@ -1,35 +1,77 @@
 {
- "43349282": {
-  "firstSeen": "2026-08-04",
-  "rejected": "tuin te klein (achtertuin 37 m2 < 50 m2)"
- },
- "44432055": {
-  "firstSeen": "2026-08-15",
-  "rejected": "prijs 425000 buiten bereik 300-400k (Badlaan 16)"
- },
- "44491985": {
-  "firstSeen": "2026-08-15",
-  "rejected": "prijs 415000 buiten bereik 300-400k (Molenweg 3)"
- },
- "43344440": {
-  "firstSeen": "2026-08-15",
-  "rejected": "prijs 415000 buiten bereik 300-400k (De Buizerd 32)"
- },
  "44412111": {
-  "firstSeen": "2026-08-15",
-  "rejected": "prijs 695000 buiten bereik 300-400k (Jan Binneslaan 84)"
+  "firstSeen": "2026-12-03",
+  "rejected": "prijs 695k (Jan Binneslaan 84)"
  },
- "44403077": {
-  "firstSeen": "2026-08-15",
-  "rejected": "prijs 289000 onder minimum 300k (Vossepol 37)"
+ "44568334": {
+  "firstSeen": "2026-12-03",
+  "rejected": "2 slk (Langelaan 32)"
  },
- "44410119": {
-  "firstSeen": "2026-07-16"
+ "44429430": {
+  "firstSeen": "2026-12-03",
+  "rejected": "garagebox (Rooilijn 5-L)"
  },
- "44493687": {
-  "firstSeen": "2026-07-16"
+ "44452454": {
+  "firstSeen": "2026-12-03",
+  "rejected": "parkeergelegenheid (Kloosterstraat)"
+ },
+ "e49c5510": {
+  "firstSeen": "2026-12-03",
+  "rejected": "huur: 2 slk, geen tuin (De Dellen 16-G)"
  },
  "43398655": {
-  "firstSeen": "2026-07-16"
+  "firstSeen": "2026-12-03",
+  "rejected": "oud id TS-69, heraangeboden als 44570871"
+ },
+ "44660090": {
+  "firstSeen": "2026-12-03",
+  "rejected": "2 slk (Groningerstraat 88)"
+ },
+ "44510687": {
+  "firstSeen": "2026-12-03",
+  "rejected": "huur: appartement 1 kamer (Provincialeweg 66-C Opende)"
+ },
+ "44682923": {
+  "firstSeen": "2026-12-03",
+  "rejected": "2 slk, prijs 275k (De Houtduif 42)"
+ },
+ "44668554": {
+  "firstSeen": "2026-12-03",
+  "rejected": "prijs 435k > 430k (Vierhuisterweg 26-K, criteria 03-12)"
+ },
+ "44685983": {
+  "firstSeen": "2026-12-03",
+  "rejected": "prijs 435k > 430k (Ringwyk 18, criteria 03-12)"
+ },
+ "44677611": {
+  "firstSeen": "2026-12-03",
+  "rejected": "prijs 250k < 280k (Langelaan 45, criteria 03-12)"
+ },
+ "44576249": {
+  "firstSeen": "2026-11-20"
+ },
+ "43344440": {
+  "firstSeen": "2026-11-20"
+ },
+ "44660201": {
+  "firstSeen": "2026-11-20"
+ },
+ "44513201": {
+  "firstSeen": "2026-10-13"
+ },
+ "44653782": {
+  "firstSeen": "2026-11-20"
+ },
+ "44512633": {
+  "firstSeen": "2026-09-26"
+ },
+ "44570871": {
+  "firstSeen": "2026-09-22"
+ },
+ "44567944": {
+  "firstSeen": "2026-08-20"
+ },
+ "44652646": {
+  "firstSeen": "2026-11-20"
  }
 }
