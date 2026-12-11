@@ -76,7 +76,7 @@
   }
   .foto{display:block; width:100%; height:190px; object-fit:cover; background:#e6ecf5}
   .huis.nofoto .foto{display:none}
-  .row{padding:1rem 1.15rem; display:grid; grid-template-columns:3.2rem 1fr auto; gap:1rem; align-items:center}
+  .row{padding:1rem 1.15rem; display:grid; grid-template-columns:3.2rem minmax(0,1fr) auto; gap:1rem; align-items:center}
   .scorebox{
     width:3.2rem; height:3.2rem; border-radius:10px; background:var(--accent-soft);
     display:flex; flex-direction:column; align-items:center; justify-content:center;
@@ -118,11 +118,14 @@
   footer{margin-top:2rem; font-size:.78rem; color:var(--muted); max-width:70ch}
   footer p+p{margin-top:.5rem}
   @media (max-width:640px){
-    .row{grid-template-columns:2.7rem 1fr}
+    .row{grid-template-columns:2.7rem minmax(0,1fr)}
+    .specs span{white-space:normal}
     .prijs{grid-column:2; text-align:left}
     .badges{justify-content:flex-start}
     .updated{text-align:left}
   }
+  .row > div{min-width:0}
+  .huis h2, .plaats, .specs, .bron{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
