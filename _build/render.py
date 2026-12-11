@@ -9,6 +9,10 @@ Sinds 2026-08-17: ondersteunt koop ÉN huur. Elk object in listings.json heeft
 een veld "type": "koop" (default) of "huur". Voor huur: prijs = kale huur per
 maand, perceel mag ontbreken, tuin is verplicht (scan filtert) maar kent geen
 minimumgrootte.
+
+Optioneel veld "aangeboden_sinds" (YYYY-MM-DD): sinds wanneer de aanbieder de woning
+aanbiedt (Funda/makelaar "aangeboden sinds"/publicatiedatum). Leeg = onbekend; dan toont
+de site de datum waarop de scan hem voor het eerst vond (firstSeen), anders gelabeld.
 """
 import json, statistics, sys, os, html
 
@@ -121,6 +125,7 @@ for w in listings:
         "dist": 0, "rand": False,
         "bronnen": [esc(b) for b in (w.get("bronnen") or [])],
         "firstSeen": first, "status": "nieuw" if is_new else "actueel",
+        "aangeboden": esc((w.get("aangeboden_sinds") or "")[:10]),
     })
 
 items.sort(key=lambda x: (not x["pin"], not x["hoofd"], -x["score"]))

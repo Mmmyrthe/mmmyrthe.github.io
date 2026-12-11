@@ -204,6 +204,17 @@ function labelBadge(l){
   const cls = l.startsWith("A") ? "b-eA" : l==="B" ? "b-eB" : l==="C" ? "b-eC" : l==="D" ? "b-eD" : l==="E" ? "b-eE" : "b-eFG";
   return `<span class="badge ${cls}" title="Energielabel ${l} — schaal van A (zeer zuinig) tot G (onzuinig)">Energielabel ${l}</span>`;
 }
+function dagenGeleden(iso){
+  const d = Math.round((new Date(new Date().toISOString().slice(0,10)) - new Date(iso)) / 86400000);
+  return d <= 0 ? "vandaag" : d === 1 ? "gisteren" : d + " dagen geleden";
+}
+function aangebodenTxt(x){
+  const iso = x.aangeboden || x.firstSeen; if(!iso || !/^\d{4}-\d{2}-\d{2}$/.test(iso)) return "";
+  const nl = iso.split("-").reverse().join("-");
+  return x.aangeboden
+    ? `<div class="bron" title="Datum waarop de aanbieder de woning online zette">Aangeboden sinds: <b>${nl}</b> (${dagenGeleden(iso)})</div>`
+    : `<div class="bron" title="De aanbieder vermeldt geen datum; dit is de dag waarop de scan hem voor het eerst vond">Voor het eerst gevonden: <b>${nl}</b> (${dagenGeleden(iso)})</div>`;
+}
 function card(x){
   const foto = x.foto
     ? `<img class="foto" src="${x.foto}" loading="lazy" alt="Foto ${x.adres}" referrerpolicy="no-referrer" onerror="this.closest('.huis').classList.add('nofoto')">`
@@ -216,6 +227,7 @@ function card(x){
         <h2><a href="${x.url}" target="_blank" rel="noopener">${x.adres}</a></h2>
         <div class="plaats">${x.plaats}${x.bouwjaar ? " &middot; bouwjaar " + x.bouwjaar : ""}</div>
         ${x.bronnen && x.bronnen.length ? `<div class="bron">Bron: ${x.bronnen.join(" &middot; ")}</div>` : ""}
+        ${aangebodenTxt(x)}
         <div class="specs">
           <span>${x.woon}&nbsp;m&sup2; wonen</span>
           ${x.perceel ? `<span>${nf.format(x.perceel)}&nbsp;m&sup2; perceel</span>` : ""}
