@@ -76,7 +76,7 @@
   }
   .foto{display:block; width:100%; height:190px; object-fit:cover; background:#e6ecf5}
   .huis.nofoto .foto{display:none}
-  .row{padding:1rem 1.15rem; display:grid; grid-template-columns:3.2rem 1fr auto; gap:1rem; align-items:center}
+  .row{padding:1rem 1.15rem; display:grid; grid-template-columns:3.2rem minmax(0,1fr) auto; gap:1rem; align-items:center}
   .scorebox{
     width:3.2rem; height:3.2rem; border-radius:10px; background:var(--accent-soft);
     display:flex; flex-direction:column; align-items:center; justify-content:center;
@@ -118,11 +118,14 @@
   footer{margin-top:2rem; font-size:.78rem; color:var(--muted); max-width:70ch}
   footer p+p{margin-top:.5rem}
   @media (max-width:640px){
-    .row{grid-template-columns:2.7rem 1fr}
+    .row{grid-template-columns:2.7rem minmax(0,1fr)}
+    .specs span{white-space:normal}
     .prijs{grid-column:2; text-align:left}
     .badges{justify-content:flex-start}
     .updated{text-align:left}
   }
+  .row > div{min-width:0}
+  .huis h2, .plaats, .specs, .bron{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -204,6 +207,17 @@ function labelBadge(l){
   const cls = l.startsWith("A") ? "b-eA" : l==="B" ? "b-eB" : l==="C" ? "b-eC" : l==="D" ? "b-eD" : l==="E" ? "b-eE" : "b-eFG";
   return `<span class="badge ${cls}" title="Energielabel ${l} — schaal van A (zeer zuinig) tot G (onzuinig)">Energielabel ${l}</span>`;
 }
+function dagenGeleden(iso){
+  const d = Math.round((new Date(new Date().toISOString().slice(0,10)) - new Date(iso)) / 86400000);
+  return d <= 0 ? "vandaag" : d === 1 ? "gisteren" : d + " dagen geleden";
+}
+function aangebodenTxt(x){
+  const iso = x.aangeboden || x.firstSeen; if(!iso || !/^\d{4}-\d{2}-\d{2}$/.test(iso)) return "";
+  const nl = iso.split("-").reverse().join("-");
+  return x.aangeboden
+    ? `<div class="bron" title="Datum waarop de aanbieder de woning online zette">Aangeboden sinds: <b>${nl}</b> (${dagenGeleden(iso)})</div>`
+    : `<div class="bron" title="De aanbieder vermeldt geen datum; dit is de dag waarop de scan hem voor het eerst vond">Voor het eerst gevonden: <b>${nl}</b> (${dagenGeleden(iso)})</div>`;
+}
 function card(x){
   const foto = x.foto
     ? `<img class="foto" src="${x.foto}" loading="lazy" alt="Foto ${x.adres}" referrerpolicy="no-referrer" onerror="this.closest('.huis').classList.add('nofoto')">`
@@ -216,6 +230,7 @@ function card(x){
         <h2><a href="${x.url}" target="_blank" rel="noopener">${x.adres}</a></h2>
         <div class="plaats">${x.plaats}${x.bouwjaar ? " &middot; bouwjaar " + x.bouwjaar : ""}</div>
         ${x.bronnen && x.bronnen.length ? `<div class="bron">Bron: ${x.bronnen.join(" &middot; ")}</div>` : ""}
+        ${aangebodenTxt(x)}
         <div class="specs">
           <span>${x.woon}&nbsp;m&sup2; wonen</span>
           ${x.perceel ? `<span>${nf.format(x.perceel)}&nbsp;m&sup2; perceel</span>` : ""}
