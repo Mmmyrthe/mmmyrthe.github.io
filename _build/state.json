@@ -39,6 +39,10 @@
   "firstSeen": "2026-12-03",
   "rejected": "prijs 250k < 280k (Langelaan 45, criteria 03-12)"
  },
+ "44513201": {
+  "firstSeen": "2026-10-13",
+  "rejected": "verkocht (De Flexibele Makelaar, 11-12)"
+ },
  "44668554": {
   "firstSeen": "2026-11-20"
  },
@@ -48,8 +52,11 @@
  "43344440": {
   "firstSeen": "2026-11-20"
  },
- "44513201": {
-  "firstSeen": "2026-10-13"
+ "surventolaan-6-surhuisterveen": {
+  "firstSeen": "2026-12-14"
+ },
+ "johan-ter-schoeleweg-37-surhuisterveen": {
+  "firstSeen": "2026-12-14"
  },
  "44652646": {
   "firstSeen": "2026-11-20"
@@ -63,8 +70,14 @@
  "44567944": {
   "firstSeen": "2026-08-20"
  },
+ "de-kriken-69-harkema": {
+  "firstSeen": "2026-12-14"
+ },
  "44576249": {
   "firstSeen": "2026-11-20"
+ },
+ "master-hoeksmawei-16-drogeham": {
+  "firstSeen": "2026-12-14"
  },
  "44660201": {
   "firstSeen": "2026-11-20"

@@ -53,28 +53,8 @@
   "tuin_m2": 102,
   "tuin_note": "achtertuin 102 m² (zuid, achterom) + voor-/zijtuin, overkapping 18 m²",
   "zolder": true,
-  "voorbehoud": false,
-  "foto": "https://cloud.funda.nl/valentina_media/237/344/767.jpg?options=width=1080",
-  "bronnen": [
-   "Funda"
-  ]
- },
- {
-  "type": "koop",
-  "plaats": "Surhuisterveen",
-  "adres": "Torenvalk 33",
-  "prijs": 335000,
-  "woon": 110,
-  "perceel": 228,
-  "sk": 4,
-  "label": "B",
-  "bouwjaar": 1988,
-  "url": "https://www.funda.nl/detail/koop/surhuisterveen/huis-torenvalk-33/44513201/",
-  "tuin_m2": 75,
-  "tuin_note": "achtertuin 75 m² (noordoost) + voortuin en zonneterras",
-  "zolder": true,
   "voorbehoud": true,
-  "foto": "https://cloud.funda.nl/valentina_media/235/467/495.jpg?options=width=1080",
+  "foto": "https://cloud.funda.nl/valentina_media/237/344/767.jpg?options=width=1080",
   "bronnen": [
    "Funda"
   ]
@@ -153,7 +133,7 @@
   "tuin_m2": 125,
   "tuin_note": "achtertuin 125 m² (zuidwest) + voortuin en zonneterras",
   "zolder": false,
-  "voorbehoud": false,
+  "voorbehoud": true,
   "foto": "",
   "bronnen": [
    "Funda"
@@ -173,7 +153,7 @@
   "tuin_m2": 125,
   "tuin_note": "achtertuin 125 m² (zuidoost, achterom) + voortuin, garage",
   "zolder": false,
-  "voorbehoud": false,
+  "voorbehoud": true,
   "foto": "https://cloud.funda.nl/valentina_media/237/002/256.jpg?options=width=1080",
   "bronnen": [
    "Funda"
@@ -213,7 +193,7 @@
   "tuin_m2": 195,
   "tuin_note": "achtertuin 195 m² (noordoost, achterom) + voor-/zijtuin, tuinhuis",
   "zolder": false,
-  "voorbehoud": false,
+  "voorbehoud": true,
   "foto": "https://cloud.funda.nl/valentina_media/237/923/434.jpg?options=width=1080",
   "bronnen": [
    "Funda"
@@ -227,17 +207,102 @@
   "woon": 101,
   "perceel": null,
   "sk": 3,
-  "label": "",
-  "bouwjaar": "",
+  "label": "A",
+  "bouwjaar": 2012,
   "url": "https://www.funda.nl/detail/koop/surhuisterveen/huis-dubelspul-6/44693419/",
-  "tuin_m2": null,
-  "tuin_note": "uit Funda-mail: 4 kamers (3 slaapkamers + woonkamer) plus zolderkamer (volgens Myrthe, niet in de beschrijving); tuin nog niet gecontroleerd",
+  "tuin_m2": 70,
+  "tuin_note": "70 m², achtertuin 50 m² zuid + voortuin, berging met overkapping, achterom",
   "zolder": true,
   "voorbehoud": false,
   "foto": "https://cloud.funda.nl/tiara-media/a6595242-eb8e-47f8-8c8f-2b99ccaa3b0d/05b5f760-e850-47ad-af0e-4406d843896a?options=width=1080,height=720",
   "bronnen": [
-   "Funda (mail 02-12)"
+   "Funda (mail 02-12)",
+   "De Flexibele Makelaar"
   ],
   "pin": true
+ },
+ {
+  "type": "koop",
+  "plaats": "Surhuisterveen",
+  "adres": "Surventolaan 6",
+  "prijs": 435000,
+  "woon": 143,
+  "perceel": 420,
+  "sk": 3,
+  "label": "C",
+  "bouwjaar": 1969,
+  "url": "https://www.flexibele-makelaar.nl/woningaanbod/surventolaan-6-surhuisterveen",
+  "tuin_m2": 300,
+  "tuin_note": "tuin 300 m², vrijstaand",
+  "zolder": false,
+  "voorbehoud": false,
+  "foto": "https://www.flexibele-makelaar.nl/assets/uploads/woningaanbod-surventolaan-6-surhuisterveen-te-koop/Surventolaan%206%20Surhuisterveen%20-%20Hoofdafbeelding.jpg",
+  "bronnen": [
+   "De Flexibele Makelaar"
+  ],
+  "aangeboden_sinds": "2026-12-07"
+ },
+ {
+  "type": "koop",
+  "plaats": "Surhuisterveen",
+  "adres": "Johan ter Schoeleweg 37",
+  "prijs": 285000,
+  "woon": 86,
+  "perceel": 181,
+  "sk": 3,
+  "label": "D",
+  "bouwjaar": 1961,
+  "url": "https://www.flexibele-makelaar.nl/woningaanbod/johan-ter-schoeleweg-37-surhuisterveen",
+  "tuin_m2": 100,
+  "tuin_note": "tuin 100 m², achtertuin 70 m²",
+  "zolder": false,
+  "voorbehoud": false,
+  "foto": "https://www.flexibele-makelaar.nl/assets/uploads/woningaanbod-johan-ter-schoeleweg-37-surhuisterveen-te-koop/Johan%20ter%20Schoeleweg%2037%20Surhuisterveen%20-%20Hoofdafbeelding.jpg",
+  "bronnen": [
+   "De Flexibele Makelaar"
+  ],
+  "aangeboden_sinds": "2026-11-30"
+ },
+ {
+  "type": "koop",
+  "plaats": "Harkema",
+  "adres": "De Kriken 69",
+  "prijs": 335000,
+  "woon": 108,
+  "perceel": 265,
+  "sk": 4,
+  "label": "B",
+  "bouwjaar": 1988,
+  "url": "https://www.flexibele-makelaar.nl/woningaanbod/de-kriken-69-harkema",
+  "tuin_m2": 200,
+  "tuin_note": "tuin 200 m², achtertuin 100 m²",
+  "zolder": false,
+  "voorbehoud": false,
+  "foto": "https://www.flexibele-makelaar.nl/assets/uploads/woningaanbod-de-kriken-69-harkema-te-koop/De%20Kriken%2069%20Harkema%20-%20Hoofdafbeelding.jpg",
+  "bronnen": [
+   "De Flexibele Makelaar"
+  ],
+  "aangeboden_sinds": "2026-12-11"
+ },
+ {
+  "type": "koop",
+  "plaats": "Drogeham",
+  "adres": "Master Hoeksmawei 16",
+  "prijs": 300000,
+  "woon": 94,
+  "perceel": 335,
+  "sk": 3,
+  "label": "C",
+  "bouwjaar": 1980,
+  "url": "https://www.flexibele-makelaar.nl/woningaanbod/master-hoeksmawei-16-drogeham",
+  "tuin_m2": 220,
+  "tuin_note": "tuin 220 m², achtertuin 175 m²",
+  "zolder": false,
+  "voorbehoud": false,
+  "foto": "https://www.flexibele-makelaar.nl/assets/uploads/woningaanbod-master-hoeksmawei-16-drogeham-te-koop/_aanbodFeatureImage/1775514/Master%20Hoeksmawei%2016%20Drogeham%20-%20Hoofdafbeelding.webp",
+  "bronnen": [
+   "De Flexibele Makelaar"
+  ],
+  "aangeboden_sinds": ""
  }
 ]
