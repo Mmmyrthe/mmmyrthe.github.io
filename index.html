@@ -293,8 +293,9 @@ async function volledigeScan(){
       st.textContent = d.bezig ? `Er loopt al een scan, klaar rond ${hhmm(d.klaarRond)}.`
         : (d.reden === "dagmax" ? "Vandaag is er al vaak gescand; morgen kan het weer." : `Net gescand (${hhmm(d.last)}). Opnieuw kan vanaf ${hhmm(d.volgendeMogelijk)}.`);
       if(d.bezig) planHerladen(d.klaarRond);
-    } else st.textContent = "De scan kon nu niet starten. Probeer het later opnieuw.";
-  }catch(e){ st.textContent = "De scan kon nu niet starten. Probeer het later opnieuw."; }
+    } else if(d.reden === "taak") st.textContent = `De scantaak gaf geen antwoord (code ${d.code}). Probeer het over een paar minuten opnieuw.`;
+    else st.textContent = "De scan kon nu niet starten. Probeer het later opnieuw.";
+  }catch(e){ st.textContent = "Verversen op afroep is nog niet actief. De automatische scan draait elke ochtend rond 08:52."; }
   finally{ knop.disabled = false; }
 }
 fetch(SCAN_URL).then(r=>r.json()).then(toonScan).catch(()=>{});
