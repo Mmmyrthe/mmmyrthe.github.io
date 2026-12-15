@@ -304,5 +304,48 @@
    "De Flexibele Makelaar"
   ],
   "aangeboden_sinds": ""
+ },
+ {
+  "type": "koop",
+  "plaats": "Surhuisterveen",
+  "adres": "De Buizerd 11",
+  "prijs": 415000,
+  "woon": 110,
+  "perceel": 288,
+  "sk": 3,
+  "label": "A",
+  "bouwjaar": 1991,
+  "url": "https://www.vastgoednederland.nl/koopwoningen/surhuisterveen/woning-681135-de-buizerd-11",
+  "tuin_m2": 59,
+  "tuin_note": "tuin 59 m², achtertuin zuidwest (beschut) + terras 14 m²; zolder (bergruimte, vaste trap) kan 4e slaapkamer worden",
+  "zolder": false,
+  "voorbehoud": false,
+  "foto": "https://d36jewe1e30sna.cloudfront.net/properties/9231/kv/11/1c9110ace2d9986d907a8f42c035d91d91633773ffa27d5c8984252b7c2c567b_thumb.jpg?t=1796479035",
+  "bronnen": [
+   "VBO (FactorNoord Makelaars)",
+   "Huispedia"
+  ],
+  "aangeboden_sinds": "2026-12-05"
+ },
+ {
+  "type": "koop",
+  "plaats": "Surhuisterveen",
+  "adres": "Verkerckstraat 41",
+  "prijs": 360000,
+  "woon": 122,
+  "perceel": 218,
+  "sk": 5,
+  "label": "A",
+  "bouwjaar": 1972,
+  "url": "https://huispedia.nl/surhuisterveen/9231gz/verkerckstraat/41#verkerckstraat-41-surhuisterveen",
+  "tuin_m2": null,
+  "tuin_note": "tuin nog niet gecontroleerd (tussenwoning, perceel 218 m²)",
+  "zolder": false,
+  "voorbehoud": false,
+  "foto": "https://d36jewe1e30sna.cloudfront.net/properties/9231/gz/41/id_8464686_6a88cdc4bb3b21787350468_thumb.jpg?t=1787349956",
+  "bronnen": [
+   "Huispedia"
+  ],
+  "aangeboden_sinds": "2026-08-22"
  }
 ]
