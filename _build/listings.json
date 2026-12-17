@@ -142,26 +142,6 @@
  {
   "type": "koop",
   "plaats": "Surhuisterveen",
-  "adres": "Ds. Boekholtstraat 40",
-  "prijs": 399000,
-  "woon": 92,
-  "perceel": 352,
-  "sk": 3,
-  "label": "D",
-  "bouwjaar": 1962,
-  "url": "https://www.funda.nl/detail/koop/surhuisterveen/huis-ds-boekholtstraat-40/44652646/",
-  "tuin_m2": 125,
-  "tuin_note": "achtertuin 125 m² (zuidoost, achterom) + voortuin, garage",
-  "zolder": false,
-  "voorbehoud": true,
-  "foto": "https://cloud.funda.nl/valentina_media/237/002/256.jpg?options=width=1080",
-  "bronnen": [
-   "Funda"
-  ]
- },
- {
-  "type": "koop",
-  "plaats": "Surhuisterveen",
   "adres": "Vierhuisterweg 26-K",
   "prijs": 435000,
   "woon": 124,
@@ -347,5 +327,89 @@
    "Huispedia"
   ],
   "aangeboden_sinds": "2026-08-22"
+ },
+ {
+  "type": "koop",
+  "plaats": "Opende",
+  "adres": "Bensmastraat 28",
+  "prijs": 315000,
+  "woon": 118,
+  "perceel": 191,
+  "sk": 4,
+  "label": "C",
+  "bouwjaar": 1976,
+  "url": "https://www.huislijn.nl/koopwoning/nederland/groningen/4464937/bensmastraat-28-opende",
+  "tuin_m2": 115,
+  "tuin_note": "achtertuin ca. 115 m² (zuid), houten veranda ca. 20 m², vrijstaande berging; 4e slaapkamer op zolder (13 m²)",
+  "zolder": true,
+  "voorbehoud": false,
+  "foto": "https://cdn-v4.huislijn.nl/objects/4464937/de0b23da7620f1446efa8c78bd225cb9fe845b86/l.webp",
+  "bronnen": [
+   "Huislijn (De Flexibele Makelaar)"
+  ],
+  "aangeboden_sinds": ""
+ },
+ {
+  "type": "huur",
+  "plaats": "Buitenpost",
+  "adres": "Scheltingastraat 30",
+  "prijs": 679,
+  "woon": 0,
+  "perceel": 0,
+  "sk": 3,
+  "label": "",
+  "bouwjaar": "",
+  "url": "https://hurenbij.swa.frl/actueel-aanbod/scheltingastraat-30-buitenpost-2022-921",
+  "tuin_m2": null,
+  "tuin_note": "sociale huur, tussenwoning; tuin nog niet gecontroleerd, woonoppervlak niet vermeld; reageren t/m 21-12-2026; inschrijving bij SWA nodig (inkomenstoets, passend toewijzen)",
+  "zolder": false,
+  "voorbehoud": false,
+  "foto": "",
+  "bronnen": [
+   "SWA"
+  ],
+  "aangeboden_sinds": "2026-12-17"
+ },
+ {
+  "type": "huur",
+  "plaats": "Buitenpost",
+  "adres": "De Wiek 29",
+  "prijs": 713,
+  "woon": 0,
+  "perceel": 0,
+  "sk": 3,
+  "label": "",
+  "bouwjaar": "",
+  "url": "https://hurenbij.swa.frl/actueel-aanbod/de-wiek-29-buitenpost-2022-918",
+  "tuin_m2": null,
+  "tuin_note": "sociale huur, tussenwoning; tuin nog niet gecontroleerd, woonoppervlak niet vermeld; reageren t/m 21-12-2026; inschrijving bij SWA nodig (inkomenstoets, passend toewijzen)",
+  "zolder": false,
+  "voorbehoud": false,
+  "foto": "",
+  "bronnen": [
+   "SWA"
+  ],
+  "aangeboden_sinds": "2026-12-17"
+ },
+ {
+  "type": "huur",
+  "plaats": "Drogeham",
+  "adres": "Dykswal 29",
+  "prijs": 713,
+  "woon": 0,
+  "perceel": 0,
+  "sk": 3,
+  "label": "",
+  "bouwjaar": "",
+  "url": "https://hurenbij.swa.frl/actueel-aanbod/dykswal-29-drogeham-2022-919",
+  "tuin_m2": null,
+  "tuin_note": "sociale huur, tussenwoning; tuin nog niet gecontroleerd, woonoppervlak niet vermeld; reageren t/m 21-12-2026; inschrijving bij SWA nodig (inkomenstoets, passend toewijzen)",
+  "zolder": false,
+  "voorbehoud": false,
+  "foto": "",
+  "bronnen": [
+   "SWA"
+  ],
+  "aangeboden_sinds": "2026-12-17"
  }
 ]

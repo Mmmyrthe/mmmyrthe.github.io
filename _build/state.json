@@ -51,6 +51,34 @@
   "firstSeen": "2026-12-16",
   "rejected": "€ 495.000 boven budget, verkocht o.v. (Dijkstra)"
  },
+ "44652646": {
+  "firstSeen": "2026-11-20",
+  "rejected": "verkocht (Van der Velde & Hoen, 17-12) (Ds. Boekholtstraat 40)"
+ },
+ "johan-ter-schoeleweg-27-surhuisterveen": {
+  "firstSeen": "2026-12-17",
+  "rejected": "€ 230.000 < 280k (Huispedia)"
+ },
+ "swa-lustenburg-32-surhuizum": {
+  "firstSeen": "2026-12-17",
+  "rejected": "huur SWA: 1 slk"
+ },
+ "swa-boekweitstrjitte-63-harkema": {
+  "firstSeen": "2026-12-17",
+  "rejected": "huur SWA: 1 slk"
+ },
+ "swa-gaikemastrjitte-7-augustinusga": {
+  "firstSeen": "2026-12-17",
+  "rejected": "huur SWA: 1 slk"
+ },
+ "swa-eringalaan-26-buitenpost": {
+  "firstSeen": "2026-12-17",
+  "rejected": "huur SWA: seniorenappartement"
+ },
+ "bethlehemsreed-boelenslaan": {
+  "firstSeen": "2026-12-17",
+  "rejected": "huur: appartement 2 kamers (Huurwoningen.nl)"
+ },
  "44668554": {
   "firstSeen": "2026-11-20"
  },
@@ -72,9 +100,6 @@
  "woning-681135-de-buizerd-11": {
   "firstSeen": "2026-12-15"
  },
- "44652646": {
-  "firstSeen": "2026-11-20"
- },
  "44512633": {
   "firstSeen": "2026-09-26"
  },
@@ -93,6 +118,9 @@
  "master-hoeksmawei-16-drogeham": {
   "firstSeen": "2026-12-14"
  },
+ "bensmastraat-28-opende": {
+  "firstSeen": "2026-12-17"
+ },
  "44660201": {
   "firstSeen": "2026-11-20"
  },
@@ -101,5 +129,14 @@
  },
  "44685983": {
   "firstSeen": "2026-11-20"
+ },
+ "scheltingastraat-30-buitenpost-2022-921": {
+  "firstSeen": "2026-12-17"
+ },
+ "de-wiek-29-buitenpost-2022-918": {
+  "firstSeen": "2026-12-17"
+ },
+ "dykswal-29-drogeham-2022-919": {
+  "firstSeen": "2026-12-17"
  }
 }
