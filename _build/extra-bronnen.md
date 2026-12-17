@@ -23,3 +23,12 @@ Een woning die alleen bij de makelaar staat en nog niet op Funda: meld hem in de
   Deze site toont een robotcontrole ("Just a moment", 403): dan overslaan en noteren, niet omzeilen.
 
 De laatste vier hebben zelden iets in het zoekgebied: alleen de overzichtspagina bekijken, geen detailpagina's van woningen buiten het gebied.
+
+## Toegevoegd 17-12-2026 (onderzoek regio)
+- Makelaardij van der Wier (Opende): https://www.makelaardijvanderwier.nl/woningaanbod/koop en /woningaanbod/huur
+  Kantoor in Opende zelf; klein aanbod, vaak Drachten. Alleen het overzicht bekijken.
+- Noorderlicht Makelaars (Drachten, veel verkopen in de regio): https://www.noorderlichtmakelaars.nl/woning-aanbod/
+  Let op: "Opeinde" is een ander dorp (bij Drachten), niet Opende. Alleen woningen in het zoekgebied.
+- Niet scanbaar vanuit de cloud (robots.txt onbereikbaar), wel zelf inschrijven: Mijn Makelaar Mink (Drachten, verkocht
+  Vierhuisterweg 24), Varwijk & Sibma (Ureterp), Makelaarswerk Drachten, Jacqueline Nome Makelaars (Buitenpost),
+  De Vries & De Vlieger (Surhuisterveen). Hun aanbod komt via Funda-mail en Huispedia toch binnen.

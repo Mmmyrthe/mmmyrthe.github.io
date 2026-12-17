@@ -10,14 +10,15 @@ Werk zelfstandig; stel geen vragen. De URL's hieronder zijn vooraf goedgekeurd. 
 ## Criteria (03-12-2026)
 - Koop: woonhuis (geen appartement), € 280.000 t/m € 435.000, minimaal 3 slaapkamers, met tuin.
 - Huur: geen prijsgrens, minimaal 3 slaapkamers, met tuin.
-- Rangorde regelt _build/render.py: Surhuisterveen +10 en bovenaan; _build/streets.json +5; _build/streets_avoid.json (o.a. Taeke Schuilengalaan) −10; zolderslaapkamer alleen vermelden. Favorieten bovenaan: "pin": true en elke woning in een straat uit _build/streets_favoriet.json (o.a. Vierhuisterweg). Nieuwe woning in favoriete straat: "⭐ favoriete straat" in de samenvatting. Deze bestanden en pins niet aanpassen.
+- Rangorde regelt _build/render.py: Surhuisterveen +10 en bovenaan; _build/streets.json +5; _build/streets_avoid.json (o.a. Taeke Schuilengalaan) −10; zolderslaapkamer alleen vermelden. Favorieten bovenaan: "pin": true en elke woning in een straat uit _build/streets_favoriet.json (o.a. Vierhuisterweg). Nieuwe woning in favoriete straat: "⭐ favoriete straat" in de samenvatting, met het advies uit claude/tactiek.md (op of boven vraagprijs bieden). Deze bestanden en pins niet aanpassen.
 - Slaapkamers = kamers − 1 (Funda-mail, Pararius, Huurwoningen.nl noemen kamers incl. woonkamer), tenzij de detailpagina het exacte aantal geeft.
 - AANGEBODEN SINDS (Myrthe 11-12): leg per woning vast sinds wanneer hij wordt aangeboden in het veld aangeboden_sinds (YYYY-MM-DD), uit Funda "Aangeboden sinds" (omrekenen vanaf VANDAAG) of de publicatiedatum bij Pararius, Huurwoningen.nl of de makelaar. Eenmaal ingevuld behouden; onbekend = "". Ook voor bestaande woningen proberen zolang de detailpagina bereikbaar is. Vermeld het in de samenvatting.
 - Tuin onbekend is geen reden om weg te laten; alleen vaststaand "geen tuin / alleen balkon" valt af.
 
 ## Stappen
 1. DATUM/TIJD: `TZ=Europe/Amsterdam date +%F` → VANDAAG; `TZ=Europe/Amsterdam date +"%d-%m-%Y %H:%M"` → TIJDSTIP.
-2. REPO: werk in Mmmyrthe/mmmyrthe.github.io op branch main. Verwijder/hernoem NOOIT: CNAME, .nojekyll, .gitignore, _build/*, assets/*, firebase/*, brabant/* (andere site, niet aanraken), claude/scan-instructies.md. _build/render.py en _build/template.html niet vervangen. Raak myrthe-brabant niet aan.
+2. TACTIEK: claude/tactiek.md en de sectie id="tactiek" in _build/template.html niet aanpassen (alleen lezen).
+2b. REPO: werk in Mmmyrthe/mmmyrthe.github.io op branch main. Verwijder/hernoem NOOIT: CNAME, .nojekyll, .gitignore, _build/*, assets/*, firebase/*, brabant/* (andere site, niet aanraken), claude/scan-instructies.md. _build/render.py en _build/template.html niet vervangen. Raak myrthe-brabant niet aan.
 3. LOGBOEK: lees claude/gevonden-woningen.md, _build/listings.json en _build/state.json.
 4. FUNDA-MAIL (hoofdbron): als Gmail beschikbaar is, zoek `from:notificaties@service.funda.nl newer_than:2d` en lees elke mail volledig (get_thread, FULL_CONTENT). Per woning: adres, postcode/plaats, prijs, woonoppervlak, kamers, funda-link (id = laatste getal), foto (cloud.funda.nl/tiara-media-afbeelding vlak vóór het adres; "width=360,height=240" → "width=1080,height=720"). Alleen het zoekgebied; Brabant-huur negeren. Geen Gmail: noteren en doorgaan.
 5. ZOEKPAGINA'S (aanvullend; mogen falen):
@@ -32,6 +33,8 @@ Werk zelfstandig; stel geen vragen. De URL's hieronder zijn vooraf goedgekeurd. 
    - Jaap.nl koop: https://www.jaap.nl/koophuizen/friesland/achtkarspelen/surhuisterveen
    - Marktplaats: https://www.marktplaats.nl/q/huis+surhuisterveen/ en https://www.marktplaats.nl/q/huurwoning+surhuisterveen/ (alleen echte woningen in het gebied).
    - SWA (sociale huur): https://swa.frl — reageertermijn in tuin_note ("reageren t/m ...; inschrijving bij SWA nodig").
+   - Makelaardij van der Wier (Opende) koop: https://www.makelaardijvanderwier.nl/woningaanbod/koop
+   - Noorderlicht Makelaars: https://www.noorderlichtmakelaars.nl/woning-aanbod/ (Opeinde ≠ Opende)
    - Lokale makelaars: alle pagina's en regels uit _build/extra-bronnen.md. Alleen bij makelaar en nog niet op Funda: "🆕 nog niet op Funda".
    - Bron onbereikbaar (no rule allows host, captcha, 403, robots, "Just a moment", 0 resultaten): één keer opnieuw (ook via WebFetch), dan overslaan en noteren. Robotcontrole nooit omzeilen. Lege bron ≠ woningen verdwenen.
 6. VERGELIJKEN: nieuw = id niet in state.json/listings.json en niet afgewezen. Verdwenen alleen als een werkende bron hem niet meer toont; bij twijfel laten staan. Zelfde adres via meerdere bronnen = één woning.
