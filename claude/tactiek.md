@@ -8,7 +8,7 @@ De samenvatting op de site staat in `_build/template.html` (sectie id="tactiek")
 | Datum | Woning | Vraagprijs | Ons bod | Reactie / uitkomst |
 |---|---|---|---|---|
 | dec 2026 | Dûbelspul 6, Surhuisterveen (Funda 44693419) | € 337.500 | € 350.000, daarna € 355.000 | Te ver af. Waarschijnlijk is rond € 365.000 geboden (±8% boven vraag). Verloren. |
-| dec 2026 | Vierhuisterweg 26-K, Surhuisterveen (Funda 44668554) | € 435.000 | € 425.000 | "Kom met een bod als je serieus bent." Verkoper wil € 460.000 (+5,7%). Loopt nog. |
+| dec 2026 | Vierhuisterweg 26-K, Surhuisterveen (Funda 44668554) | € 435.000 | € 425.000 | "Kom met een bod als je serieus bent." Verkoper wil € 460.000 (+5,7%). **Afgewezen** (bod niet serieus genomen; Myrthe 18-12). |
 
 Vierhuisterweg = de straat waar Myrthes vriend het liefst wil wonen (staat in `_build/streets_favoriet.json`).
 Ter vergelijking: Vierhuisterweg 24 (146 m², 5 slk, perceel 329 m², Mijn Makelaar Mink) stond voor € 325.000 k.k. en is verkocht (verkoopprijs onbekend).

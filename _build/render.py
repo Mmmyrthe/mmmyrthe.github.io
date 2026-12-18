@@ -15,7 +15,7 @@ aanbiedt (Funda/makelaar "aangeboden sinds"/publicatiedatum). Leeg = onbekend; d
 de site de datum waarop de scan hem voor het eerst vond (firstSeen), anders gelabeld.
 
 Optioneel veld "geboden" (sinds 18-12-2026, op verzoek Myrthe): {"bod": 425000,
-"status": "lopend" | "verloren" | "gewonnen", "notitie": "..."}. Zo'n woning staat
+"status": "lopend" | "afgewezen" | "verloren" | "gewonnen", "notitie": "..."}. Zo'n woning staat
 NIET in de gewone lijst maar als klein kaartje in de strook "Geboden" bovenaan.
 """
 import json, statistics, sys, os, html
@@ -155,11 +155,12 @@ def euro(v):
     return "€ " + format(int(v), ",").replace(",", ".") if isinstance(v, (int, float)) else ""
 
 STATUS_TXT = {"lopend": ("Bod loopt", "g-lopend"), "verloren": ("Niet gekregen", "g-verloren"),
+              "afgewezen": ("Bod afgewezen", "g-verloren"),
               "gewonnen": ("Gekregen!", "g-gewonnen")}
 def geboden_html(lst):
     if not lst:
         return ""
-    volg = {"gewonnen": 0, "lopend": 1, "verloren": 2}
+    volg = {"gewonnen": 0, "lopend": 1, "afgewezen": 2, "verloren": 3}
     lst = sorted(lst, key=lambda w: volg.get((w["geboden"].get("status") or "").lower(), 3))
     out = []
     for w in lst:
