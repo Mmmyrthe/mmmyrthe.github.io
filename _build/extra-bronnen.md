@@ -8,9 +8,9 @@ Hetzelfde adres dat ook op Funda staat = één woning met meerdere bronnen. Stat
 Een woning die alleen bij de makelaar staat en nog niet op Funda: meld hem in de samenvatting met "🆕 nog niet op Funda".
 
 ## Lokale makelaars (eigen site)
-- De Flexibele Makelaar (Surhuisterveen): https://www.flexibele-makelaar.nl/woningaanbod/surhuisterveen
-  Ook per dorp: /woningaanbod/harkema, /woningaanbod/opende, /woningaanbod/surhuizum, /woningaanbod/augustinusga,
-  /woningaanbod/boelenslaan, /woningaanbod/drogeham, /woningaanbod/doezum (404 = geen aanbod in dat dorp).
+- De Flexibele Makelaar (Surhuisterveen): staat als eigen stap in claude/scan-instructies.md (stap 5).
+  Lees NIET /woningaanbod/{plaats} (laadt dynamisch, leeg via WebFetch) maar de lijst-URL
+  https://www.flexibele-makelaar.nl/partials/listing?type=woningaanbod&city={plaats} (getest 18-12-2026, werkt via WebFetch).
   Detailpagina's: https://www.flexibele-makelaar.nl/woningaanbod/{straat-nr-plaats}.
 - Van der Velde & Hoen (Surhuisterveen): https://www.vandervelde-hoen.nl/aanbod/surhuisterveen (volgende pagina's ?page=2, 3, …)
   Ook https://www.vandervelde-hoen.nl/aanbod/surhuizum. Koop en huur staan door elkaar; let op de status.
