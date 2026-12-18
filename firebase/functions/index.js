@@ -58,11 +58,17 @@ exports.frieslandscan = onRequest(
     const r = await fetch(FIRE_URL.value().trim(), {
       method: "POST",
       headers: { "Authorization": "Bearer " + ROUTINE_TOKEN.value().trim(),
-                 "anthropic-beta": "experimental-cc-routine-2026-04-01",
-                 "anthropic-version": "2023-06-01", "Content-Type": "application/json" },
+                 "anthropic-version": "2026-10-21", "Content-Type": "application/json" },
       body: JSON.stringify({ text: "Gestart via de knop Aanbod verversen op de site." }),
     });
-    if (!r.ok) { await ref.set({ last: 0 }, { merge: true }); return res.status(502).json({ ok: false, reden: "taak", code: r.status }); }
+    if (!r.ok) {
+      const tekst = (await r.text()).slice(0, 500);
+      console.error("Fire-aanroep mislukt", r.status, tekst);
+      await ref.set({ last: 0 }, { merge: true });
+      let melding = "";
+      try { melding = JSON.parse(tekst).error.message || ""; } catch (e) { melding = tekst; }
+      return res.status(502).json({ ok: false, reden: "taak", code: r.status, melding });
+    }
     return res.json({ ok: true, gestart: st.last, klaarRond: st.klaarRond });
   }
 );
