@@ -58,8 +58,8 @@ exports.frieslandscan = onRequest(
     const r = await fetch(FIRE_URL.value().trim(), {
       method: "POST",
       headers: { "Authorization": "Bearer " + ROUTINE_TOKEN.value().trim(),
-                 "anthropic-version": "2026-10-21", "Content-Type": "application/json" },
-      body: JSON.stringify({ text: "Gestart via de knop Aanbod verversen op de site." }),
+                 "anthropic-version": "2026-10-21" },
+      // Geen tekst meesturen: deze taak draait alleen zijn opgeslagen opdracht.
     });
     if (!r.ok) {
       const tekst = (await r.text()).slice(0, 500);
