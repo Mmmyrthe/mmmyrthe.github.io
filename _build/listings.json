@@ -33,7 +33,7 @@
   "tuin_m2": null,
   "tuin_note": "achter- en voortuin (onderhoudsarm, overkapping), houten garage",
   "zolder": true,
-  "voorbehoud": false,
+  "voorbehoud": true,
   "foto": "https://cloud.funda.nl/valentina_media/233/534/445.jpg?options=width=1080",
   "bronnen": [
    "Funda"
@@ -55,26 +55,6 @@
   "zolder": true,
   "voorbehoud": true,
   "foto": "https://cloud.funda.nl/valentina_media/237/344/767.jpg?options=width=1080",
-  "bronnen": [
-   "Funda"
-  ]
- },
- {
-  "type": "koop",
-  "plaats": "Harkema",
-  "adres": "Warmoltsstrjitte 22",
-  "prijs": 399000,
-  "woon": 129,
-  "perceel": 385,
-  "sk": 3,
-  "label": "C",
-  "bouwjaar": 1959,
-  "url": "https://www.funda.nl/detail/koop/harkema/huis-warmoltsstrjitte-22/44653782/",
-  "tuin_m2": 110,
-  "tuin_note": "achtertuin 110 m² (zuidoost) + voortuin, tuinkamer",
-  "zolder": false,
-  "voorbehoud": true,
-  "foto": "https://cloud.funda.nl/valentina_media/237/042/355.jpg?options=width=1080",
   "bronnen": [
    "Funda"
   ]
@@ -421,5 +401,69 @@
    "SWA"
   ],
   "aangeboden_sinds": "2026-12-17"
+ },
+ {
+  "type": "koop",
+  "plaats": "Surhuisterveen",
+  "adres": "Vossepol 34",
+  "prijs": 285000,
+  "woon": 108,
+  "perceel": 165,
+  "sk": 4,
+  "label": "B",
+  "bouwjaar": 1972,
+  "url": "https://www.funda.nl/detail/koop/surhuisterveen/huis-vossepol-34/44619343/",
+  "tuin_m2": null,
+  "tuin_note": "achtertuin op het zuiden (grotendeels bestraat, overkapping, achterom) + voortuin",
+  "zolder": false,
+  "voorbehoud": false,
+  "foto": "https://cloud.funda.nl/valentina_media/239/205/971.jpg?options=width=1080",
+  "bronnen": [
+   "Funda",
+   "Huispedia"
+  ],
+  "aangeboden_sinds": "2026-12-18"
+ },
+ {
+  "type": "koop",
+  "plaats": "Drogeham",
+  "adres": "Skoallepaad 4",
+  "prijs": 399000,
+  "woon": 115,
+  "perceel": 271,
+  "sk": 4,
+  "label": "A",
+  "bouwjaar": 2004,
+  "url": "https://www.funda.nl/detail/koop/drogeham/huis-skoallepaad-4/44686738/",
+  "tuin_m2": 60,
+  "tuin_note": "achtertuin 60 m² (noordwest, achterom) + voor- en zijtuin, 2-onder-1-kap",
+  "zolder": true,
+  "voorbehoud": false,
+  "foto": "https://cloud.funda.nl/valentina_media/238/882/603.jpg?options=width=1080",
+  "bronnen": [
+   "Funda"
+  ],
+  "aangeboden_sinds": ""
+ },
+ {
+  "type": "koop",
+  "plaats": "Boelenslaan",
+  "adres": "Boelenswei 60",
+  "prijs": 395000,
+  "woon": 105,
+  "perceel": 440,
+  "sk": 3,
+  "label": "C",
+  "bouwjaar": 1959,
+  "url": "https://www.funda.nl/detail/koop/boelenslaan/huis-boelenswei-60/44677865/",
+  "tuin_m2": null,
+  "tuin_note": "vrijstaand, tuin rondom (perceel 440 m²) + zonneterras",
+  "zolder": false,
+  "voorbehoud": false,
+  "foto": "https://cloud.funda.nl/valentina_media/237/609/757.jpg?options=width=1080",
+  "bronnen": [
+   "Funda"
+  ],
+  "aangeboden_sinds": ""
  }
 ]
