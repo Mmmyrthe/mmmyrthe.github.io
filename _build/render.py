@@ -13,6 +13,10 @@ minimumgrootte.
 Optioneel veld "aangeboden_sinds" (YYYY-MM-DD): sinds wanneer de aanbieder de woning
 aanbiedt (Funda/makelaar "aangeboden sinds"/publicatiedatum). Leeg = onbekend; dan toont
 de site de datum waarop de scan hem voor het eerst vond (firstSeen), anders gelabeld.
+
+Optioneel veld "geboden" (sinds 18-12-2026, op verzoek Myrthe): {"bod": 425000,
+"status": "lopend" | "verloren" | "gewonnen", "notitie": "..."}. Zo'n woning staat
+NIET in de gewone lijst maar als klein kaartje in de strook "Geboden" bovenaan.
 """
 import json, statistics, sys, os, html
 
@@ -82,6 +86,7 @@ def score_huur(w):
 REQ_KOOP = ("url", "adres", "prijs", "woon", "sk")
 REQ_HUUR = ("url", "adres", "prijs", "woon", "sk")
 items = []
+geboden = []
 seen_ids = set()
 new_ids = []
 skipped = []
@@ -91,6 +96,9 @@ for w in listings:
     missing = [k for k in required if w.get(k) in (None, "")]
     if missing:
         skipped.append((w.get("adres") or w.get("url") or "?", missing))
+        continue
+    if w.get("geboden"):
+        geboden.append(w)
         continue
     buiten = (w["sk"] < MIN_SK or
               (typ == "koop" and not (MIN_KOOP <= w["prijs"] <= MAX_KOOP)))
@@ -139,6 +147,38 @@ for i, entry in state.items():
         newstate[i] = entry
 for it in items:
     newstate[it["id"]] = {"firstSeen": it["firstSeen"]}
+for w in geboden:
+    gi = fid(w["url"])
+    newstate[gi] = {"firstSeen": state.get(gi, {}).get("firstSeen") or SCAN_DATE}
+
+def euro(v):
+    return "€ " + format(int(v), ",").replace(",", ".") if isinstance(v, (int, float)) else ""
+
+STATUS_TXT = {"lopend": ("Bod loopt", "g-lopend"), "verloren": ("Niet gekregen", "g-verloren"),
+              "gewonnen": ("Gekregen!", "g-gewonnen")}
+def geboden_html(lst):
+    if not lst:
+        return ""
+    volg = {"gewonnen": 0, "lopend": 1, "verloren": 2}
+    lst = sorted(lst, key=lambda w: volg.get((w["geboden"].get("status") or "").lower(), 3))
+    out = []
+    for w in lst:
+        g = w["geboden"]
+        st = (g.get("status") or "").lower()
+        txt, cls = STATUS_TXT.get(st, (esc(g.get("status") or "Geboden"), "g-lopend"))
+        if w.get("voorbehoud") and st != "gewonnen":
+            txt = "Verkocht o.v."; cls = "g-verloren"
+        foto = ('<img src="%s" loading="lazy" alt="" referrerpolicy="no-referrer" onerror="this.remove()">' % esc(w["foto"])) if w.get("foto") else ""
+        bod = euro(g.get("bod"))
+        out.append(
+            '<a class="gb %s" href="%s" target="_blank" rel="noopener">%s<div class="gb-t">'
+            '<b>%s</b><span>%s · vraag %s</span>'
+            '<span class="gb-st">%s%s</span>%s</div></a>' % (
+                cls, esc(w["url"]), foto, esc(w["adres"]), esc(w.get("plaats") or ""),
+                euro(w.get("prijs")), txt, (" · ons bod " + bod) if bod else "",
+                ('<span class="gb-n">%s</span>' % esc(g["notitie"])) if g.get("notitie") else ""))
+    return ('<section class="geboden" aria-label="Huizen waarop geboden is"><h2 class="sectie">Geboden</h2>'
+            '<div class="gb-rij">%s</div></section>' % "".join(out))
 json.dump(newstate, open(os.path.join(HERE, "state.json"), "w"), ensure_ascii=False, indent=1)
 
 # index.html renderen
@@ -151,7 +191,8 @@ tmpl = open(os.path.join(HERE, "template.html")).read()
 data_js = json.dumps(items, ensure_ascii=False).replace("</", "<\\/")
 # kleine tokens EERST vervangen, __DATA__ als laatste — zo kan woningtekst
 # (adres/tuin) nooit per ongeluk een placeholder-token corrumperen
-html_out = (tmpl.replace("__NKOOP__", str(len(koop)))
+html_out = (tmpl.replace("__GEBODEN__", geboden_html(geboden))
+                .replace("__NKOOP__", str(len(koop)))
                 .replace("__NHUUR__", str(len(huur)))
                 .replace("__N__", str(n))
                 .replace("__UPDATED__", UPDATED)
@@ -161,6 +202,7 @@ html_out = (tmpl.replace("__NKOOP__", str(len(koop)))
 open(os.path.join(ROOT, "index.html"), "w").write(html_out)
 
 summary = "%d nieuwe woning(en)" % len(new_ids) if new_ids else "geen nieuwe woningen"
+summary += ", %d in strook Geboden" % len(geboden)
 print("Gerenderd: %d woningen (%d koop, %d huur), %s, mediaan koop € %s" % (
     n, len(koop), len(huur), summary, format(med, ",").replace(",", ".")))
 for adres, missing in skipped:

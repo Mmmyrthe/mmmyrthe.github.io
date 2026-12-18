@@ -157,7 +157,12 @@
   "foto": "https://cloud.funda.nl/valentina_media/237/356/770.jpg?options=width=1080",
   "bronnen": [
    "Funda"
-  ]
+  ],
+  "geboden": {
+   "bod": 425000,
+   "status": "lopend",
+   "notitie": "verkoper wil € 460.000"
+  }
  },
  {
   "type": "koop",
@@ -199,7 +204,12 @@
    "Funda (mail 02-12)",
    "De Flexibele Makelaar"
   ],
-  "pin": true
+  "pin": true,
+  "geboden": {
+   "bod": 355000,
+   "status": "verloren",
+   "notitie": "anderen boden ± € 365.000"
+  }
  },
  {
   "type": "koop",
