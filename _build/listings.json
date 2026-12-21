@@ -225,9 +225,9 @@
   "bouwjaar": 1961,
   "url": "https://www.flexibele-makelaar.nl/woningaanbod/johan-ter-schoeleweg-37-surhuisterveen",
   "tuin_m2": 100,
-  "tuin_note": "tuin 100 m², achtertuin 70 m²",
+  "tuin_note": "tuin 100 m², achtertuin 70 m²; onder bod (21-12)",
   "zolder": false,
-  "voorbehoud": false,
+  "voorbehoud": true,
   "foto": "https://www.flexibele-makelaar.nl/assets/uploads/woningaanbod-johan-ter-schoeleweg-37-surhuisterveen-te-koop/Johan%20ter%20Schoeleweg%2037%20Surhuisterveen%20-%20Hoofdafbeelding.jpg",
   "bronnen": [
    "De Flexibele Makelaar",
@@ -340,69 +340,6 @@
    "Huislijn (De Flexibele Makelaar)"
   ],
   "aangeboden_sinds": ""
- },
- {
-  "type": "huur",
-  "plaats": "Buitenpost",
-  "adres": "Scheltingastraat 30",
-  "prijs": 682,
-  "woon": 0,
-  "perceel": 0,
-  "sk": 3,
-  "label": "",
-  "bouwjaar": "",
-  "url": "https://hurenbij.swa.frl/actueel-aanbod/scheltingastraat-30-buitenpost-2022-921",
-  "tuin_m2": null,
-  "tuin_note": "sociale huur, tussenwoning; tuin nog niet gecontroleerd, woonoppervlak niet vermeld; reageren t/m 21-12-2026; inschrijving bij SWA nodig (inkomenstoets, passend toewijzen)",
-  "zolder": false,
-  "voorbehoud": false,
-  "foto": "",
-  "bronnen": [
-   "SWA"
-  ],
-  "aangeboden_sinds": "2026-12-17"
- },
- {
-  "type": "huur",
-  "plaats": "Buitenpost",
-  "adres": "De Wiek 29",
-  "prijs": 716,
-  "woon": 0,
-  "perceel": 0,
-  "sk": 3,
-  "label": "",
-  "bouwjaar": "",
-  "url": "https://hurenbij.swa.frl/actueel-aanbod/de-wiek-29-buitenpost-2022-918",
-  "tuin_m2": null,
-  "tuin_note": "sociale huur, tussenwoning; tuin nog niet gecontroleerd, woonoppervlak niet vermeld; reageren t/m 21-12-2026; inschrijving bij SWA nodig (inkomenstoets, passend toewijzen)",
-  "zolder": false,
-  "voorbehoud": false,
-  "foto": "",
-  "bronnen": [
-   "SWA"
-  ],
-  "aangeboden_sinds": "2026-12-17"
- },
- {
-  "type": "huur",
-  "plaats": "Drogeham",
-  "adres": "Dykswal 29",
-  "prijs": 716,
-  "woon": 0,
-  "perceel": 0,
-  "sk": 3,
-  "label": "",
-  "bouwjaar": "",
-  "url": "https://hurenbij.swa.frl/actueel-aanbod/dykswal-29-drogeham-2022-919",
-  "tuin_m2": null,
-  "tuin_note": "sociale huur, tussenwoning; tuin nog niet gecontroleerd, woonoppervlak niet vermeld; reageren t/m 21-12-2026; inschrijving bij SWA nodig (inkomenstoets, passend toewijzen)",
-  "zolder": false,
-  "voorbehoud": false,
-  "foto": "",
-  "bronnen": [
-   "SWA"
-  ],
-  "aangeboden_sinds": "2026-12-17"
  },
  {
   "type": "koop",
