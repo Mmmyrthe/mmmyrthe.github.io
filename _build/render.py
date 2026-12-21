@@ -44,6 +44,10 @@ def rd(p, default):
         return default
 
 listings = rd("listings.json", [])
+# Myrthe 21-12-2026: nooit woningen in Drogeham tonen (ook niet als een bron ze onder Harkema/Surhuisterveen zet)
+EXCLUDE_PLAATS = {"drogeham"}
+listings = [l for l in listings if str(l.get("plaats", "")).strip().lower() not in EXCLUDE_PLAATS
+            and "drogeham" not in str(l.get("adres", "")).lower()]
 state = rd("state.json", {})   # { woning_id: {"firstSeen": "YYYY-MM-DD"} }
 streets = [s.lower() for s in rd("streets.json", [])]  # voorkeursstraten (optioneel)
 avoid = [s.lower() for s in rd("streets_avoid.json", [])]  # minder fijne straten (-10)

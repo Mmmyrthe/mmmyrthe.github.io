@@ -258,27 +258,6 @@
  },
  {
   "type": "koop",
-  "plaats": "Drogeham",
-  "adres": "Master Hoeksmawei 16",
-  "prijs": 300000,
-  "woon": 94,
-  "perceel": 335,
-  "sk": 3,
-  "label": "C",
-  "bouwjaar": 1980,
-  "url": "https://www.flexibele-makelaar.nl/woningaanbod/master-hoeksmawei-16-drogeham",
-  "tuin_m2": 220,
-  "tuin_note": "tuin 220 m², achtertuin 175 m²",
-  "zolder": false,
-  "voorbehoud": false,
-  "foto": "https://www.flexibele-makelaar.nl/assets/uploads/woningaanbod-master-hoeksmawei-16-drogeham-te-koop/_aanbodFeatureImage/1775514/Master%20Hoeksmawei%2016%20Drogeham%20-%20Hoofdafbeelding.webp",
-  "bronnen": [
-   "De Flexibele Makelaar"
-  ],
-  "aangeboden_sinds": ""
- },
- {
-  "type": "koop",
   "plaats": "Surhuisterveen",
   "adres": "De Buizerd 11",
   "prijs": 415000,
@@ -362,27 +341,6 @@
    "Huispedia"
   ],
   "aangeboden_sinds": "2026-12-18"
- },
- {
-  "type": "koop",
-  "plaats": "Drogeham",
-  "adres": "Skoallepaad 4",
-  "prijs": 399000,
-  "woon": 115,
-  "perceel": 271,
-  "sk": 4,
-  "label": "A",
-  "bouwjaar": 2004,
-  "url": "https://www.funda.nl/detail/koop/drogeham/huis-skoallepaad-4/44686738/",
-  "tuin_m2": 60,
-  "tuin_note": "achtertuin 60 m² (noordwest, achterom) + voor- en zijtuin, 2-onder-1-kap",
-  "zolder": true,
-  "voorbehoud": false,
-  "foto": "https://cloud.funda.nl/valentina_media/238/882/603.jpg?options=width=1080",
-  "bronnen": [
-   "Funda"
-  ],
-  "aangeboden_sinds": ""
  },
  {
   "type": "koop",
