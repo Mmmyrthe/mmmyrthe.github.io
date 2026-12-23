@@ -82,26 +82,6 @@
  {
   "type": "koop",
   "plaats": "Surhuisterveen",
-  "adres": "Taeke Schuilengalaan 75",
-  "prijs": 356000,
-  "woon": 97,
-  "perceel": 270,
-  "sk": 3,
-  "label": "C",
-  "bouwjaar": 1955,
-  "url": "https://www.funda.nl/detail/koop/surhuisterveen/huis-taeke-schuilengalaan-75/44512633/",
-  "tuin_m2": 125,
-  "tuin_note": "achtertuin 125 m² (zuidwest) + voortuin en zonneterras",
-  "zolder": false,
-  "voorbehoud": true,
-  "foto": "",
-  "bronnen": [
-   "Funda"
-  ]
- },
- {
-  "type": "koop",
-  "plaats": "Surhuisterveen",
   "adres": "Taeke Schuilengalaan 77",
   "prijs": 398000,
   "woon": 99,
@@ -293,7 +273,7 @@
   "bouwjaar": 1972,
   "url": "https://huispedia.nl/surhuisterveen/9231gz/verkerckstraat/41#verkerckstraat-41-surhuisterveen",
   "tuin_m2": null,
-  "tuin_note": "tuin nog niet gecontroleerd (tussenwoning, perceel 218 m²)",
+  "tuin_note": "tuin nog niet gecontroleerd (tussenwoning, perceel 218 m²); te koop door de eigenaar zelf, volgens Huispedia",
   "zolder": false,
   "voorbehoud": false,
   "foto": "https://d36jewe1e30sna.cloudfront.net/properties/9231/gz/41/id_8464686_6a88cdc4bb3b21787350468_thumb.jpg?t=1787349956",
