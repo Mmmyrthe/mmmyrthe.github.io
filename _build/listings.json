@@ -346,5 +346,26 @@
    "Funda"
   ],
   "aangeboden_sinds": ""
+ },
+ {
+  "type": "koop",
+  "plaats": "Augustinusga",
+  "adres": "De Opslach 5",
+  "prijs": 425000,
+  "woon": 197,
+  "perceel": 270,
+  "sk": 4,
+  "label": "A",
+  "bouwjaar": 1995,
+  "url": "https://www.vastgoednederland.nl/koopwoningen/augustinusga/woning-683584-de-opslach-5",
+  "tuin_m2": null,
+  "tuin_note": "ruime tuin met bestrating en gras (grootte niet vermeld), haventje met steigers achter de woning; praktijkruimte met eigen ingang; omschrijving noemt 5 slaapkamers, waarvan 1 op de 2e verdieping",
+  "zolder": true,
+  "voorbehoud": false,
+  "foto": "https://d1zsattj8yq64o.cloudfront.net/media/22956265/original.jpg",
+  "bronnen": [
+   "VBO (Makelaardij Th. van der Laan)"
+  ],
+  "aangeboden_sinds": "2026-12-24"
  }
 ]
