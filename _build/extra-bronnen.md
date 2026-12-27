@@ -29,6 +29,7 @@ De laatste vier hebben zelden iets in het zoekgebied: alleen de overzichtspagina
   Kantoor in Opende zelf; klein aanbod, vaak Drachten. Alleen het overzicht bekijken.
 - Noorderlicht Makelaars (Drachten, veel verkopen in de regio): https://www.noorderlichtmakelaars.nl/woning-aanbod/
   Let op: "Opeinde" is een ander dorp (bij Drachten), niet Opende. Alleen woningen in het zoekgebied.
-- Niet scanbaar vanuit de cloud (robots.txt onbereikbaar), wel zelf inschrijven: Mijn Makelaar Mink (Drachten, verkocht
-  Vierhuisterweg 24), Varwijk & Sibma (Ureterp), Makelaarswerk Drachten, Jacqueline Nome Makelaars (Buitenpost),
+- Niet scanbaar vanuit de cloud (robots.txt onbereikbaar), wel zelf inschrijven: Varwijk & Sibma (Ureterp), Makelaarswerk Drachten, Jacqueline Nome Makelaars (Buitenpost),
   De Vries & De Vlieger (Surhuisterveen). Hun aanbod komt via Funda-mail en Huispedia toch binnen.
+- Mijn Makelaar Mink (Drachten, verkocht Vierhuisterweg 24): sinds 27-12-2026 een vaste bron met eigen stap in
+  claude/scan-instructies.md (stap 5).
