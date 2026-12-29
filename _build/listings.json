@@ -257,9 +257,9 @@
   "bouwjaar": 1991,
   "url": "https://www.vastgoednederland.nl/koopwoningen/surhuisterveen/woning-681135-de-buizerd-11",
   "tuin_m2": 59,
-  "tuin_note": "tuin 59 m², achtertuin zuidwest (beschut) + terras 14 m²; zolder (bergruimte, vaste trap) kan 4e slaapkamer worden",
+  "tuin_note": "tuin 59 m², achtertuin zuidwest (beschut) + terras 14 m²; zolder (bergruimte, vaste trap) kan 4e slaapkamer worden; onder bod (29-12)",
   "zolder": false,
-  "voorbehoud": false,
+  "voorbehoud": true,
   "foto": "https://d36jewe1e30sna.cloudfront.net/properties/9231/kv/11/1c9110ace2d9986d907a8f42c035d91d91633773ffa27d5c8984252b7c2c567b_thumb.jpg?t=1796479035",
   "bronnen": [
    "VBO (FactorNoord Makelaars)",
