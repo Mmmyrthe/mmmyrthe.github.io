@@ -397,6 +397,11 @@
    "Mijn Makelaar Mink",
    "Huispedia"
   ],
+  "geboden": {
+   "bod": 340000,
+   "status": "lopend",
+   "notitie": "bezichtiging ma 4 januari, 10:00"
+  },
   "aangeboden_sinds": "2026-12-31"
  }
 ]

@@ -194,9 +194,6 @@
  "johan-ter-schoeleweg-37-surhuisterveen": {
   "firstSeen": "2026-12-14"
  },
- "44626840": {
-  "firstSeen": "2026-12-31"
- },
  "woning-681135-de-buizerd-11": {
   "firstSeen": "2026-12-15"
  },
@@ -232,5 +229,8 @@
  },
  "44693419": {
   "firstSeen": "2026-12-03"
+ },
+ "44626840": {
+  "firstSeen": "2026-12-31"
  }
 }
