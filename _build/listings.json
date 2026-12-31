@@ -375,5 +375,28 @@
    "VBO (Makelaardij Th. van der Laan)"
   ],
   "aangeboden_sinds": "2026-12-24"
+ },
+ {
+  "type": "koop",
+  "plaats": "Surhuisterveen",
+  "adres": "Dûbelspul 16",
+  "prijs": 325000,
+  "woon": 97,
+  "perceel": 139,
+  "sk": 3,
+  "label": "A",
+  "bouwjaar": 2012,
+  "url": "https://www.funda.nl/detail/koop/surhuisterveen/huis-dubelspul-16/44626840/",
+  "tuin_m2": 68,
+  "tuin_note": "achtertuin 68 m² (zuid, achterom, bestrating, borders en gazon, houten tuinhuis) + voortuin; tussenwoning met 2 dakkapellen; 3 slaapkamers op de 1e verdieping, zolder met vaste trap en 2 dakramen bruikbaar als extra kamer",
+  "zolder": true,
+  "voorbehoud": false,
+  "foto": "https://cloud.funda.nl/valentina_media/239/434/714.jpg?options=width=1080",
+  "bronnen": [
+   "Funda (mail 31-12)",
+   "Mijn Makelaar Mink",
+   "Huispedia"
+  ],
+  "aangeboden_sinds": "2026-12-31"
  }
 ]
